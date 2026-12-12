@@ -1,0 +1,1157 @@
+{
+ "_note": "Part and topic of every reference in the deck's References slides, keyed by the citation key ('KEY | words of the title' when two references share a key). 'part6' lists the citations on Toru Tamaki's Part 6 slides, which are not in the References slides; titles and links checked against arXiv, Crossref and CVF Open Access on 12 December 2026.",
+ "parts": {
+  "1": {
+   "title": "Introduction: Why Sports Video?",
+   "topics": []
+  },
+  "2": {
+   "title": "Perception: Turning Pixels into Who-Is-Where",
+   "topics": [
+    "Detection and multi-object tracking",
+    "Player identity",
+    "Pose and 3D body",
+    "Ball and shuttlecock tracking",
+    "Field registration and game state"
+   ]
+  },
+  "3": {
+   "title": "Event Understanding: From Motion to Meaning",
+   "topics": [
+    "Action spotting in soccer broadcasts",
+    "Precise and fine-grained events",
+    "Group activity and spatio-temporal action detection",
+    "Refereeing",
+    "Models and pre-training data"
+   ]
+  },
+  "4": {
+   "title": "Vision-Language Modeling: Teaching Models to Commentate",
+   "topics": [
+    "Commentary and dense captioning",
+    "Explaining referee decisions",
+    "Question answering and reasoning",
+    "Soccer foundation models",
+    "The SoccerNet family and relatives"
+   ]
+  },
+  "5": {
+   "title": "Tactical Reasoning: Reading the Game, Calling the Next Play",
+   "topics": [
+    "Space and the value of play",
+    "Tracking data and its accuracy",
+    "Racket sports",
+    "Forecasting and generating movement",
+    "Tactics assistants, simulators and imitation",
+    "Reasoning over long videos"
+   ]
+  },
+  "6": {
+   "title": "From General Video Understanding to Sports: Past to Future",
+   "topics": []
+  },
+  "7": {
+   "title": "Open Challenges: What Is Still Unsolved",
+   "topics": []
+  }
+ },
+ "refs": {
+  "Fujii+, SciRep2020": {
+   "part": 1,
+   "kind": "paper"
+  },
+  "Fujii, 2025": {
+   "part": 1,
+   "kind": "paper"
+  },
+  "Spearman, SSAC2018": {
+   "part": 1,
+   "kind": "paper",
+   "url": null,
+   "nolink": "no public copy found",
+   "why": "the deck's link (sloansportsconference.com/wp-content/uploads/2018/02/2002.pdf) is 404 and was never archived"
+  },
+  "Nakahara+, IEEEAccess2023": {
+   "part": 1,
+   "kind": "paper"
+  },
+  "Jiang+, ECCV2024": {
+   "part": 1,
+   "kind": "paper"
+  },
+  "BBC Sport / FIFA, 2026": {
+   "part": 1,
+   "kind": "other"
+  },
+  "this tutorial: paper trends": {
+   "skip": true,
+   "why": "the survey itself, listed in its own section"
+  },
+  "Redmon+, CVPR2016": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Detection and multi-object tracking"
+  },
+  "Cui+, ICCV2023": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Detection and multi-object tracking"
+  },
+  "Zhao+, 2020": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Detection and multi-object tracking"
+  },
+  "Zhang+, ECCV2022": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Detection and multi-object tracking"
+  },
+  "Huang+, RWS2024": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Detection and multi-object tracking"
+  },
+  "Sun+, MLCSA2024": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Detection and multi-object tracking"
+  },
+  "Koshkina & Elder, CVsports2024": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Player identity"
+  },
+  "Tanaka+, MMSports2024": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Pose and 3D body"
+  },
+  "Xu+, NeurIPS2022": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Pose and 3D body"
+  },
+  "MMPose Contributors, 2020": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Pose and 3D body"
+  },
+  "Xu+, TPAMI2024": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Pose and 3D body"
+  },
+  "Yeung+, CVsports2025": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Pose and 3D body"
+  },
+  "Huang+, AVSS2019": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Ball and shuttlecock tracking"
+  },
+  "Chang+, ICIP2026": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Ball and shuttlecock tracking"
+  },
+  "Sun+, ICPAI2020": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Ball and shuttlecock tracking"
+  },
+  "Tarashima+, BMVC2023": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Ball and shuttlecock tracking"
+  },
+  "Somers+, CVsports2024": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Field registration and game state"
+  },
+  "Gutiérrez-Pérez & Agudo, CVsports2024": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Field registration and game state"
+  },
+  "Joos+, 2024": {
+   "part": 2,
+   "kind": "paper",
+   "topic": "Field registration and game state"
+  },
+  "Guinness World Records, 2023": {
+   "part": 2,
+   "kind": "other"
+  },
+  "CNBC, 2023": {
+   "part": 2,
+   "kind": "other"
+  },
+  "FIFA, 2022 | Semi-automated offside": {
+   "part": 2,
+   "kind": "other"
+  },
+  "UEFA, 2025": {
+   "part": 2,
+   "kind": "other"
+  },
+  "Canon, DIGISUPER 100": {
+   "part": 2,
+   "kind": "other"
+  },
+  "SVG, 2022": {
+   "part": 2,
+   "kind": "other"
+  },
+  "Deliège+, CVsports2021": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Action spotting in soccer broadcasts"
+  },
+  "Mkhallati+, CVsports2023": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Action spotting in soccer broadcasts"
+  },
+  "Giancola+, CVsports2018": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Action spotting in soccer broadcasts"
+  },
+  "Hong+, ECCV2022": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Precise and fine-grained events"
+  },
+  "Xu+, CVPR2022": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Precise and fine-grained events"
+  },
+  "Liu+, AAAI2021": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Precise and fine-grained events"
+  },
+  "Chang, CVsports2026": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Precise and fine-grained events"
+  },
+  "Ding+, CVsports2026": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Precise and fine-grained events"
+  },
+  "Shao+, CVPR2020": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Precise and fine-grained events"
+  },
+  "Ibrahim+, CVPR2016": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Group activity and spatio-temporal action detection"
+  },
+  "Yan+, ECCV2020": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Group activity and spatio-temporal action detection"
+  },
+  "Li+, ICCV2021": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Group activity and spatio-temporal action detection"
+  },
+  "Omi+, VISAPP2025": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Group activity and spatio-temporal action detection"
+  },
+  "Han+, CVPR2022": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Group activity and spatio-temporal action detection"
+  },
+  "Demirel & Ozkan, ICIP2024": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Group activity and spatio-temporal action detection"
+  },
+  "Held+, CVsports2023": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Refereeing"
+  },
+  "Carreira & Zisserman, CVPR2017": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Models and pre-training data"
+  },
+  "Kay+, arXiv2017": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Models and pre-training data"
+  },
+  "Ren+, NeurIPS2015": {
+   "part": 3,
+   "kind": "paper",
+   "topic": "Models and pre-training data"
+  },
+  "Qwen3.5, 2026": {
+   "part": 3,
+   "kind": "other"
+  },
+  "ISU, 2026": {
+   "part": 3,
+   "kind": "other"
+  },
+  "Fujii, LFA-FG2026": {
+   "part": 3,
+   "kind": "other"
+  },
+  "IFAB, Laws of the Game 2026/27": {
+   "part": 3,
+   "kind": "other"
+  },
+  "FIFA, 2022 | Video Assistant Referee": {
+   "part": 3,
+   "kind": "other"
+  },
+  "IFAB, Laws of the Game, Law 12": {
+   "part": 3,
+   "kind": "other"
+  },
+  "Gautam+, ISM2024": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Commentary and dense captioning"
+  },
+  "Rao+, EMNLP2024": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Commentary and dense captioning"
+  },
+  "You+, ACMMM2025": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Commentary and dense captioning"
+  },
+  "Trouvain, ICPhS2011": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Commentary and dense captioning"
+  },
+  "Chen+, CVPR2025": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Commentary and dense captioning"
+  },
+  "Krishna+, ICCV2017": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Commentary and dense captioning"
+  },
+  "Held+, CVsports2024": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Explaining referee decisions"
+  },
+  "Li+, IJCV2026": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Question answering and reasoning"
+  },
+  "Rao+, ACMMM2025": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Question answering and reasoning"
+  },
+  "Xia+, ICLR2026": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Question answering and reasoning"
+  },
+  "Ding+, MMSports2026": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Question answering and reasoning"
+  },
+  "Giancola+, 2026": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Question answering and reasoning"
+  },
+  "Xia+, ICLR2025": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Question answering and reasoning"
+  },
+  "Rao+, CVPR2025": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Soccer foundation models"
+  },
+  "Yang+, CVPR2026": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "Soccer foundation models"
+  },
+  "Cioppa+, SciData2022": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "The SoccerNet family and relatives"
+  },
+  "Habel+, MMSports2022": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "The SoccerNet family and relatives"
+  },
+  "Ochin+, CVIU2026": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "The SoccerNet family and relatives"
+  },
+  "Scott+, CVsports2024": {
+   "part": 4,
+   "kind": "paper",
+   "topic": "The SoccerNet family and relatives"
+  },
+  "IBM, 2023": {
+   "part": 4,
+   "kind": "other"
+  },
+  "SoccerNet, 2027": {
+   "part": 4,
+   "kind": "other"
+  },
+  "MatchLive baseline, 2026": {
+   "part": 4,
+   "kind": "other"
+  },
+  "SoccerNet, 2026": {
+   "part": 4,
+   "kind": "other"
+  },
+  "Spearman+, SSAC2017": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Space and the value of play",
+   "nolink": "no public copy found"
+  },
+  "Fernández+, SSAC2019": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Space and the value of play"
+  },
+  "Teranishi+, MLSA2022": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Space and the value of play"
+  },
+  "Decroos+, KDD2019": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Space and the value of play"
+  },
+  "Iwashita+, MLSA2025": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Space and the value of play"
+  },
+  "Beato+, FrontPhysiol2018": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Tracking data and its accuracy"
+  },
+  "Linke+, PLOSONE2020": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Tracking data and its accuracy"
+  },
+  "Ding+, MMSports2025": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Racket sports"
+  },
+  "Wang+, KDD2023": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Racket sports"
+  },
+  "Wang+, ECMLPKDD2024": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Racket sports"
+  },
+  "Mao+, CVPR2023": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Forecasting and generating movement"
+  },
+  "Capellera+, ICLR2026": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Forecasting and generating movement"
+  },
+  "Felsen+, ECCV2018": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Forecasting and generating movement"
+  },
+  "Yeh+, CVPR2019": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Forecasting and generating movement"
+  },
+  "Yang+, ICCV2025": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Forecasting and generating movement"
+  },
+  "Lucey+, CVPR2013": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Forecasting and generating movement"
+  },
+  "Alcorn & Nguyen, 2021": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Forecasting and generating movement"
+  },
+  "Wang+, NatCommun2024": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Tactics assistants, simulators and imitation"
+  },
+  "Xu+, 2026": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Tactics assistants, simulators and imitation"
+  },
+  "Qin+, 2026": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Tactics assistants, simulators and imitation"
+  },
+  "Wen+, CVPR2026": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Tactics assistants, simulators and imitation"
+  },
+  "Kurach+, AAAI2020": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Tactics assistants, simulators and imitation"
+  },
+  "Yeung+, ComplexIntellSyst2025": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Tactics assistants, simulators and imitation"
+  },
+  "Cao+, 2026": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Reasoning over long videos"
+  },
+  "Ding+, ACCV2026 (Oral)": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Reasoning over long videos"
+  },
+  "Du+, 2026": {
+   "part": 5,
+   "kind": "paper",
+   "topic": "Reasoning over long videos"
+  },
+  "Shaw, FoT2020": {
+   "part": 5,
+   "kind": "other"
+  },
+  "Data: NBA SportVU tracking 2015-16, from LED": {
+   "part": 5,
+   "kind": "other"
+  },
+  "Data: Metrica Sports sample game 2": {
+   "part": 5,
+   "kind": "other"
+  },
+  "Shin+, CVPR2024": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Kerbl+, TOG2023": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Huang+, TOG2025": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Chandrasegaran+, NeurIPS2024": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Hu+, arXiv2025": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Somayazulu+, ECCV2026": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Menapace+, TOG2024": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Ashutosh+, CVPR2025": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Assran+, arXiv2025": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Pan+, arXiv2026": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Xiang+, NeurIPS2026": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Chefer+, ICML2025": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Kanazawa+, CVPR2018": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Zhu+, ECCV2020": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Mildenhall+, ECCV2020": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Lewin+, MMSports2023": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Jiang+, TMM2024": {
+   "part": 6,
+   "kind": "paper",
+   "topic": "General methods arriving in sports (backup slides)"
+  },
+  "Google DeepMind, Genie 3, 2025": {
+   "part": 6,
+   "kind": "other"
+  },
+  "OpenAI, Sora 2, 2025": {
+   "part": 6,
+   "kind": "other",
+   "title": "Sora 2 (video generation model, OpenAI)"
+  },
+  "Qin+, 2025": {
+   "part": 7,
+   "kind": "paper"
+  },
+  "Cioppa+, CVsports2022": {
+   "part": 7,
+   "kind": "paper"
+  },
+  "Fujii+, SIGSPATIAL2022": {
+   "part": 7,
+   "kind": "paper"
+  },
+  "Fujii+, TNNLS2024": {
+   "part": 7,
+   "kind": "paper"
+  },
+  "HELIOS2025 vs YuShan2025": {
+   "part": 7,
+   "kind": "other"
+  },
+  "Boosted HTWK vs TH-MOS": {
+   "part": 7,
+   "kind": "other"
+  }
+ },
+ "part6": [
+  {
+   "section": "Past: from pixels to field coordinates",
+   "slide": 135,
+   "items": [
+    {
+     "label": "SCCvSD",
+     "cite": "Chen & Little, CVsports 2019",
+     "title": "Sports Camera Calibration via Synthetic Data",
+     "url": "https://arxiv.org/abs/1810.10658",
+     "key": "Chen&Little, CVSports2019"
+    },
+    {
+     "label": "TVCalib",
+     "cite": "Theiner & Ewerth, WACV 2023",
+     "title": "TVCalib: Camera Calibration for Sports Field Registration in Soccer",
+     "url": "https://arxiv.org/abs/2207.11709",
+     "key": "Theiner&Ewerth, WACV2023"
+    },
+    {
+     "label": "No Bells Just Whistles",
+     "ref": "Gutiérrez-Pérez & Agudo, CVsports2024"
+    },
+    {
+     "label": "Faster R-CNN",
+     "ref": "Ren+, NeurIPS2015"
+    },
+    {
+     "label": "YOLO",
+     "ref": "Redmon+, CVPR2016"
+    },
+    {
+     "label": "ByteTrack",
+     "ref": "Zhang+, ECCV2022"
+    },
+    {
+     "label": "SportsMOT",
+     "ref": "Cui+, ICCV2023"
+    },
+    {
+     "label": "DeepSORT",
+     "cite": "Wojke et al., ICIP 2017",
+     "title": "Simple Online and Realtime Tracking with a Deep Association Metric",
+     "url": "https://arxiv.org/abs/1703.07402",
+     "key": "Wojke+, ICIP2017"
+    },
+    {
+     "label": "SoccerNet-Tracking",
+     "ref": "Cioppa+, CVsports2022"
+    }
+   ]
+  },
+  {
+   "section": "Past: 3D scenes, segmentation, pose and body models",
+   "slide": 136,
+   "items": [
+    {
+     "label": "Bundler",
+     "cite": "Snavely et al., IJCV 2008",
+     "title": "Modeling the World from Internet Photo Collections",
+     "url": "https://doi.org/10.1007/s11263-007-0107-3",
+     "key": "Snavely+, IJCV, 2008"
+    },
+    {
+     "label": "PMVS2",
+     "cite": "Furukawa & Ponce, TPAMI 2010",
+     "title": "Accurate, Dense, and Robust Multiview Stereopsis",
+     "url": "https://doi.org/10.1109/TPAMI.2009.161",
+     "key": "Furukawa&Ponce, PAMI, 2010"
+    },
+    {
+     "label": "NeRF",
+     "ref": "Mildenhall+, ECCV2020"
+    },
+    {
+     "label": "3D Gaussian Splatting",
+     "ref": "Kerbl+, TOG2023"
+    },
+    {
+     "label": "Echoes of the Coliseum",
+     "ref": "Huang+, TOG2025"
+    },
+    {
+     "label": "U-Net",
+     "cite": "Ronneberger et al., MICCAI 2015",
+     "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+     "url": "https://arxiv.org/abs/1505.04597",
+     "key": "Ronneberger+, MICCAI2015"
+    },
+    {
+     "label": "SAM 2",
+     "cite": "Ravi et al., ICLR 2025",
+     "title": "SAM 2: Segment Anything in Images and Videos",
+     "url": "https://arxiv.org/abs/2408.00714",
+     "key": "Ravi+, ICLR2025"
+    },
+    {
+     "label": "OpenPose",
+     "cite": "Cao et al., CVPR 2017",
+     "title": "Realtime Multi-Person 2D Pose Estimation using Part Affinity Fields",
+     "url": "https://arxiv.org/abs/1611.08050",
+     "key": "Cao+, CVPR2017"
+    },
+    {
+     "label": "ViTPose",
+     "ref": "Xu+, NeurIPS2022"
+    },
+    {
+     "label": "SMPL",
+     "cite": "Loper et al., TOG 2015",
+     "title": "SMPL: A Skinned Multi-Person Linear Model",
+     "url": "https://doi.org/10.1145/2816795.2818013",
+     "key": "Loper+, TOG, 2015"
+    },
+    {
+     "label": "DensePose",
+     "cite": "Güler et al., CVPR 2018",
+     "title": "DensePose: Dense Human Pose Estimation In The Wild",
+     "url": "https://arxiv.org/abs/1802.00434",
+     "key": "Güler+, CVPR2018"
+    },
+    {
+     "label": "",
+     "cite": "Matsui et al., CVPR 1998",
+     "title": "Soccer Image Sequence Computed by a Virtual Camera",
+     "url": "https://doi.org/10.1109/CVPR.1998.698705",
+     "key": "Matsui+, CVPR1998"
+    }
+   ]
+  },
+  {
+   "section": "Past: from short clips to long videos",
+   "slide": 137,
+   "items": [
+    {
+     "label": "SlowFast",
+     "cite": "Feichtenhofer et al., ICCV 2019",
+     "title": "SlowFast Networks for Video Recognition",
+     "url": "https://arxiv.org/abs/1812.03982",
+     "key": "Feichtenhofer+, ICCV2019"
+    },
+    {
+     "label": "TimeSformer",
+     "cite": "Bertasius et al., ICML 2021",
+     "title": "Is Space-Time Attention All You Need for Video Understanding?",
+     "url": "https://arxiv.org/abs/2102.05095",
+     "key": "Bertasius+, ICML2021"
+    },
+    {
+     "label": "ViViT",
+     "cite": "Arnab et al., ICCV 2021",
+     "title": "ViViT: A Video Vision Transformer",
+     "url": "https://arxiv.org/abs/2103.15691",
+     "key": "Arnab+, ICCV2021"
+    },
+    {
+     "label": "VideoMAE",
+     "cite": "Tong et al., NeurIPS 2022",
+     "title": "VideoMAE: Masked Autoencoders are Data-Efficient Learners for Self-Supervised Video Pre-Training",
+     "url": "https://arxiv.org/abs/2203.12602",
+     "key": "Tong+, NeurIPS2022"
+    },
+    {
+     "label": "EPIC-KITCHENS",
+     "cite": "Damen et al., ECCV 2018",
+     "title": "Scaling Egocentric Vision: The EPIC-KITCHENS Dataset",
+     "url": "https://arxiv.org/abs/1804.02748",
+     "key": "Damen+, ECCV2018"
+    },
+    {
+     "label": "EPIC-KITCHENS-100",
+     "cite": "Damen et al., IJCV 2021",
+     "title": "Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100",
+     "url": "https://arxiv.org/abs/2006.13256",
+     "key": "Damen+, IJCV2021"
+    },
+    {
+     "label": "Ego4D",
+     "cite": "Grauman et al., CVPR 2022",
+     "title": "Ego4D: Around the World in 3,000 Hours of Egocentric Video",
+     "url": "https://arxiv.org/abs/2110.07058",
+     "key": "Grauman+, CVPR2022"
+    },
+    {
+     "label": "CoLA",
+     "cite": "Zhang et al., CVPR 2021",
+     "title": "CoLA: Weakly-Supervised Temporal Action Localization with Snippet Contrastive Learning",
+     "url": "https://arxiv.org/abs/2103.16392",
+     "key": "Zhang+, CVPR2021"
+    },
+    {
+     "label": "T-DEED",
+     "cite": "Xarles et al., CVsports 2024",
+     "title": "T-DEED: Temporal-Discriminability Enhancer Encoder-Decoder for Precise Event Spotting in Sports Videos",
+     "url": "https://arxiv.org/abs/2404.05392",
+     "key": "Xarles+, CVSports2024"
+    },
+    {
+     "label": "CALF",
+     "cite": "Cioppa et al., CVPR 2020",
+     "title": "A Context-Aware Loss Function for Action Spotting in Soccer Videos",
+     "url": "https://arxiv.org/abs/1912.01326",
+     "key": "Cioppa+, CVPR2020"
+    },
+    {
+     "label": "STAR",
+     "cite": "Gritsenko et al., CVPR 2024",
+     "title": "End-to-End Spatio-Temporal Action Localisation with Video Transformers",
+     "url": "https://arxiv.org/abs/2304.12160",
+     "key": "Gritsenko+, CVPR2024"
+    },
+    {
+     "label": "",
+     "cite": "Vondrick et al., CVPR 2016",
+     "title": "Anticipating Visual Representations from Unlabeled Video",
+     "url": "https://arxiv.org/abs/1504.08023",
+     "key": "Vondrick+, CVPR2016"
+    },
+    {
+     "label": "",
+     "cite": "Ke et al., CVPR 2019",
+     "title": "Time-Conditioned Action Anticipation in One Shot",
+     "url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Ke_Time-Conditioned_Action_Anticipation_in_One_Shot_CVPR_2019_paper.html",
+     "key": "Ke+, CVPR2019"
+    },
+    {
+     "label": "",
+     "cite": "Gammulle et al., ICCV 2019",
+     "title": "Predicting the Future: A Jointly Learnt Model for Action Anticipation",
+     "url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Gammulle_Predicting_the_Future_A_Jointly_Learnt_Model_for_Action_Anticipation_ICCV_2019_paper.html",
+     "key": "Gammule+, ICCV2019"
+    },
+    {
+     "label": "FineGym",
+     "ref": "Shao+, CVPR2020"
+    }
+   ]
+  },
+  {
+   "section": "Now: vision-language models",
+   "slide": 139,
+   "items": [
+    {
+     "label": "CLIP",
+     "cite": "Radford et al., ICML 2021",
+     "title": "Learning Transferable Visual Models From Natural Language Supervision",
+     "url": "https://arxiv.org/abs/2103.00020",
+     "key": "Radford+, ICML2021"
+    },
+    {
+     "label": "BLIP",
+     "cite": "Li et al., ICML 2022",
+     "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+     "url": "https://arxiv.org/abs/2201.12086",
+     "key": "Li+, ICML2022"
+    },
+    {
+     "label": "LLaVA",
+     "cite": "Liu et al., NeurIPS 2023",
+     "title": "Visual Instruction Tuning",
+     "url": "https://arxiv.org/abs/2304.08485",
+     "key": "Liu+, NeurIPS2023"
+    },
+    {
+     "label": "Qwen-VL",
+     "cite": "Bai et al., arXiv 2023",
+     "title": "Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond",
+     "url": "https://arxiv.org/abs/2308.12966",
+     "key": "Bai+, arXiv2023"
+    },
+    {
+     "label": "InternVL",
+     "cite": "Chen et al., CVPR 2024",
+     "title": "InternVL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks",
+     "url": "https://arxiv.org/abs/2312.14238",
+     "key": "Chen+, CVPR2024"
+    },
+    {
+     "label": "InternVideo",
+     "cite": "Wang et al., arXiv 2022",
+     "title": "InternVideo: General Video Foundation Models via Generative and Discriminative Learning",
+     "url": "https://arxiv.org/abs/2212.03191",
+     "key": "Wang+, arXiv2022"
+    },
+    {
+     "label": "BLIP-2",
+     "cite": "Li et al., ICML 2023",
+     "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+     "url": "https://arxiv.org/abs/2301.12597",
+     "key": "Li+, ICML2023"
+    },
+    {
+     "label": "Video-LLaVA",
+     "cite": "Lin et al., EMNLP 2024",
+     "title": "Video-LLaVA: Learning United Visual Representation by Alignment Before Projection",
+     "url": "https://arxiv.org/abs/2311.10122",
+     "key": "Lin+, EMNLP2024"
+    },
+    {
+     "label": "Grounding DINO",
+     "cite": "Liu et al., ECCV 2024",
+     "title": "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection",
+     "url": "https://arxiv.org/abs/2303.05499",
+     "key": "Liu+, ECCV2024"
+    },
+    {
+     "label": "QVHighlights",
+     "cite": "Lei et al., NeurIPS 2021",
+     "title": "QVHighlights: Detecting Moments and Highlights in Videos via Natural Language Queries",
+     "url": "https://arxiv.org/abs/2107.09609",
+     "key": "Lei+, NeurIPS2021"
+    },
+    {
+     "label": "",
+     "cite": "Wasim et al., CVPR 2024",
+     "title": "Video-GroundingDINO: Towards Open-Vocabulary Spatio-Temporal Video Grounding",
+     "url": "https://arxiv.org/abs/2401.00901",
+     "key": "Wasim+, CVPR2024"
+    },
+    {
+     "label": "BadmintonQA",
+     "ref": "Ding+, MMSports2026"
+    }
+   ]
+  },
+  {
+   "section": "Now: end-to-end models, foundation models and agents",
+   "slide": 141,
+   "items": [
+    {
+     "label": "MOTIP",
+     "cite": "Gao et al., CVPR 2025",
+     "title": "Multiple Object Tracking as ID Prediction",
+     "url": "https://arxiv.org/abs/2403.16848",
+     "key": "Gao+, CVPR2025"
+    },
+    {
+     "label": "",
+     "cite": "Tang et al., CVPR 2020",
+     "title": "Uncertainty-aware Score Distribution Learning for Action Quality Assessment",
+     "url": "https://arxiv.org/abs/2006.07665",
+     "key": "Tang+, CVPR2020"
+    },
+    {
+     "label": "SoccerMaster",
+     "ref": "Yang+, CVPR2026"
+    },
+    {
+     "label": "MatchVision",
+     "ref": "Rao+, CVPR2025"
+    },
+    {
+     "label": "VideoAgent",
+     "cite": "Fan et al., ECCV 2024",
+     "title": "VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding",
+     "url": "https://arxiv.org/abs/2403.11481",
+     "key": "Fan+, ECCV2024"
+    },
+    {
+     "label": "LVAgent",
+     "cite": "Chen et al., ICCV 2025",
+     "title": "LVAgent: Long Video Understanding by Multi-Round Dynamical Collaboration of MLLM Agents",
+     "url": "https://arxiv.org/abs/2503.10200",
+     "key": "Chen+, ICCV2025"
+    },
+    {
+     "label": "VideoChat-M1",
+     "cite": "Chen et al., CVPR 2026",
+     "title": "VideoChat-M1: Collaborative Policy Planning for Video Understanding via Multi-Agent Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2511.19524",
+     "key": "Chen+, CVPR2026"
+    }
+   ]
+  },
+  {
+   "section": "Future: judging plays in context",
+   "slide": 143,
+   "items": [
+    {
+     "label": "AnomalyRuler",
+     "cite": "Yang et al., ECCV 2024",
+     "title": "Follow the Rules: Reasoning for Video Anomaly Detection with Large Language Models",
+     "url": "https://arxiv.org/abs/2407.10299",
+     "key": "Yang+, ECCV2024"
+    },
+    {
+     "label": "MLLM-as-a-Judge",
+     "cite": "Wang et al., CVPR 2025",
+     "title": "MLLM-as-a-Judge for Image Safety without Human Labeling",
+     "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_MLLM-as-a-Judge_for_Image_Safety_without_Human_Labeling_CVPR_2025_paper.html",
+     "key": "Wang+, CVPR2025"
+    }
+   ]
+  },
+  {
+   "section": "Future: beyond visible actions",
+   "slide": 145,
+   "items": [
+    {
+     "label": "Group activity recognition",
+     "cite": "Kim et al., CVPR 2022",
+     "title": "Detector-Free Weakly Supervised Group Activity Recognition",
+     "url": "https://arxiv.org/abs/2204.02139",
+     "key": "Kim+, CVPR2022"
+    },
+    {
+     "label": "Context-Interactive Reasoning",
+     "cite": "Ai et al., ECCV 2026",
+     "title": "",
+     "url": null,
+     "key": "Ai+, ECCV2026"
+    },
+    {
+     "label": "State-change counterfactuals",
+     "cite": "Kung et al., ICCV 2025",
+     "title": "What Changed and What Could Have Changed? State-Change Counterfactuals for Procedure-Aware Video Representation Learning",
+     "url": "https://arxiv.org/abs/2503.21055",
+     "key": "Kung+, ICCV2025"
+    }
+   ]
+  },
+  {
+   "section": "Future: long-term analysis",
+   "slide": 147,
+   "items": [
+    {
+     "label": "GIF",
+     "cite": "Wojtulewicz et al., WACV 2026",
+     "title": "Advancing Player Identification and Tracking with Global ID Fusion (GIF)",
+     "url": "https://openaccess.thecvf.com/content/WACV2026/html/Wojtulewicz_Advancing_Player_Identification_and_Tracking_with_Global_ID_Fusion_GIF_WACV_2026_paper.html",
+     "key": "Wojtulewicz+, WACV2026"
+    },
+    {
+     "label": "AmsterTime",
+     "cite": "Yildiz et al., ICPR 2022",
+     "title": "AmsterTime: A Visual Place Recognition Benchmark Dataset for Severe Domain Shift",
+     "url": "https://arxiv.org/abs/2203.16291",
+     "key": "Yildiz+, ICPR2022"
+    },
+    {
+     "label": "BoQ",
+     "cite": "Ali-bey et al., CVPR 2024",
+     "title": "BoQ: A Place is Worth a Bag of Learnable Queries",
+     "url": "https://arxiv.org/abs/2405.07364",
+     "key": "Ali-bey+, CVPR2024"
+    },
+    {
+     "label": "CricaVPR",
+     "cite": "Lu et al., CVPR 2024",
+     "title": "CricaVPR: Cross-image Correlation-aware Representation Learning for Visual Place Recognition",
+     "url": "https://arxiv.org/abs/2402.19231",
+     "key": "Lu+, CVPR2024"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2709 @@
+{
+ "deck": "ACCV2026_tutorial_alll_v4.pptx",
+ "refs": [
+  {
+   "key": "Fujii+, SciRep2020",
+   "title": "Physically-interpretable classification of biological network dynamics for complex collective motions (graph DMD)",
+   "url": "https://doi.org/10.1038/s41598-020-58064-w",
+   "ref_slide": 228
+  },
+  {
+   "key": "Fujii, 2025",
+   "title": "Machine Learning in Sports: Open Approach for Next Play Analytics (book, Springer, 2025; open access)",
+   "url": "https://link.springer.com/book/10.1007/978-981-96-1445-5",
+   "ref_slide": 228
+  },
+  {
+   "key": "Spearman, SSAC2018",
+   "title": "Beyond Expected Goals",
+   "url": "http://www.sloansportsconference.com/wp-content/uploads/2018/02/2002.pdf",
+   "ref_slide": 228
+  },
+  {
+   "key": "Nakahara+, IEEEAccess2023",
+   "title": "Action Valuation of On- and Off-Ball Soccer Players Based on Multi-Agent Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2305.17886",
+   "ref_slide": 228
+  },
+  {
+   "key": "Photo: Antony Stanley, CC BY-SA 2.0",
+   "title": "Lin Dan Returns The Shuttlecock, London 2012 Olympics (Wikimedia Commons); on the Part 2 opener cropped, background blurred, corner marks added",
+   "url": "https://commons.wikimedia.org/wiki/File:Lin_Dan_Returns_The_Shuttlecock_(7758849992).jpg",
+   "ref_slide": 228
+  },
+  {
+   "key": "Jiang+, ECCV2024",
+   "title": "WorldPose: A World Cup Dataset for Global 3D Human Pose Estimation",
+   "url": "https://eth-ait.github.io/WorldPoseDataset/",
+   "ref_slide": 228
+  },
+  {
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose",
+   "title": "Argentina v Croatia, FIFA World Cup 2022 semi-final, Lusail Stadium, the first seconds after the kick-off: FIFA's international feed and the players' 3D positions of the WorldPose dataset (sequence ARG_CRO_220001), used under its licence",
+   "url": "https://eth-ait.github.io/WorldPoseDataset/",
+   "ref_slide": 229
+  },
+  {
+   "key": "Redmon+, CVPR2016",
+   "title": "You Only Look Once: Unified, Real-Time Object Detection",
+   "url": "https://arxiv.org/abs/1506.02640",
+   "ref_slide": 229
+  },
+  {
+   "key": "Somers+, CVsports2024",
+   "title": "SoccerNet Game State Reconstruction: End-to-End Athlete Tracking and Identification on a Minimap",
+   "url": "https://arxiv.org/abs/2404.11335",
+   "ref_slide": 229
+  },
+  {
+   "key": "Cui+, ICCV2023",
+   "title": "SportsMOT: A Large Multi-Object Tracking Dataset in Multiple Sports Scenes",
+   "url": "https://arxiv.org/abs/2304.05170",
+   "ref_slide": 229
+  },
+  {
+   "key": "Tanaka+, MMSports2024",
+   "title": "3D Pose-Based Temporal Action Segmentation for Figure Skating (FS-Jump3D)",
+   "url": "https://arxiv.org/abs/2408.16638",
+   "ref_slide": 229
+  },
+  {
+   "key": "Zhao+, 2020",
+   "title": "McGill Hockey Player Tracking Dataset: NHL broadcast clips with player boxes and jersey numbers (project report)",
+   "url": "https://github.com/grant81/hockeyTrackingDataset",
+   "ref_slide": 229
+  },
+  {
+   "key": "Video: Philippines v Palestine, FIBA Asia Championship 2015, from SportsMOT",
+   "title": "Philippines v Palestine, men's basketball, FIBA Asia Championship 2015, Changsha, China (the score graphic 'PHI ... PLE ... ASIA CHAMPIONSHIP' and the boards 'CHANGSHA - HUNAN', 'FIBA ... CHINA 2015'), fourth quarter (game clock about 9:52-9:49), with FIBA's score graphic: clip v_4r8QL_wglzQ_c001 of the SportsMOT dataset (Cui et al. 2023, CC BY-NC 4.0)",
+   "url": "https://github.com/MCG-NJU/SportsMOT",
+   "ref_slide": 230
+  },
+  {
+   "key": "Zhang+, ECCV2022",
+   "title": "ByteTrack: Multi-Object Tracking by Associating Every Detection Box",
+   "url": "https://arxiv.org/abs/2110.06864",
+   "ref_slide": 230
+  },
+  {
+   "key": "Video: Australia v USA, FIBA Women's World Cup 2018, from SportsMOT",
+   "title": "Australia v USA, FIBA Women's Basketball World Cup 2018, Tenerife, Spain (the score graphic 'FIBA AUS 27 42 USA 3rd ... TENERIFE-SPAIN 2018' and '#FIBAWWC' on the floor), third quarter (game clock about 6:15-5:35), with FIBA's score graphic: clip v_5ekaksddqrc_c005 of the SportsMOT dataset (Cui et al. 2023, CC BY-NC 4.0)",
+   "url": "https://github.com/MCG-NJU/SportsMOT",
+   "ref_slide": 230
+  },
+  {
+   "key": "Huang+, RWS2024",
+   "title": "Iterative Scale-Up ExpansionIoU and Deep Features Association for Multi-Object Tracking in Sports (RWS: Workshop on Real-World Surveillance: Applications and Challenges, WACV 2024)",
+   "url": "https://arxiv.org/abs/2306.13074",
+   "ref_slide": 230
+  },
+  {
+   "key": "Sun+, MLCSA2024",
+   "title": "GTA: Global Tracklet Association for Multi-Object Tracking in Sports (MLCSA: Workshop on Machine Learning and Computing for Visual Semantic Analysis, ACCV 2024)",
+   "url": "https://arxiv.org/abs/2411.08216",
+   "ref_slide": 230
+  },
+  {
+   "key": "Video: Luzern v Basel, Swiss Super League 2019, from SoccerNet-GSR",
+   "title": "FC Luzern v FC Basel, Swiss Super League, 30 March 2019, Swissporarena: the raw main-camera broadcast footage of SoccerNet Game State Reconstruction (sequences SNGS-032 and SNGS-025); the match identified from the boards, kits, shirt numbers and line-ups",
+   "url": "https://www.soccer-net.org/",
+   "ref_slide": 231
+  },
+  {
+   "key": "Koshkina & Elder, CVsports2024",
+   "title": "A General Framework for Jersey Number Recognition in Sports Video",
+   "url": "https://arxiv.org/abs/2405.13896",
+   "ref_slide": 231
+  },
+  {
+   "key": "Video: Japan v Canada, volleyball friendly 2019, from SportsMOT",
+   "title": "Japan v Canada, men's volleyball international friendly in Japan, 2019 (the broadcast's caption), a Japanese television broadcast (the copy carries a '360 Volleyball' watermark): clips v_0kUtTtmLaJA_c004 and c008 of the SportsMOT dataset (Cui et al. 2023, CC BY-NC 4.0)",
+   "url": "https://github.com/MCG-NJU/SportsMOT",
+   "ref_slide": 231
+  },
+  {
+   "key": "Video: Korea v India, Tokyo 2020 volleyball qualifier, from SportsMOT",
+   "title": "Korea v India, men's volleyball, the AVC continental qualification tournament for the Tokyo 2020 Olympics, Jiangmen, China (the banner), with the FIVB score graphic: clip v_9MHDmAMxO5I_c006 of the SportsMOT dataset (Cui et al. 2023, CC BY-NC 4.0)",
+   "url": "https://github.com/MCG-NJU/SportsMOT",
+   "ref_slide": 231
+  },
+  {
+   "key": "Photo: Harold Cunningham/FIFA, Arab Cup 2021",
+   "title": "The offside operator's screen of FIFA's semi-automated offside technology at the FIFA Arab Cup 2021 (Qatar v Iraq, Al Bayt Stadium, Al Khor, 6 December 2021): the 3D offside replay, the views of the tracking cameras along its foot ('EPTS Camera 5, 6, 7') and the cameras' list at the right. Photo by Harold Cunningham/FIFA, on FIFA's page on the technology; cut at the left",
+   "url": "https://inside.fifa.com/technical/football-technology/football-technologies-and-innovations-at-the-fifa-world-cup-2022/semi-automated-offside-technology",
+   "ref_slide": 232
+  },
+  {
+   "key": "Image: FIFA, Club World Cup 2021",
+   "title": "FIFA's 3D replay of an offside call at the FIFA Club World Cup 2021, where the semi-automated offside technology was trialled live: the players' limbs from the positional data the decision was made with, the offside line, 'VAR OFFSIDE'. On FIFA's page on the technology ('FCWC21 incident'); cropped",
+   "url": "https://inside.fifa.com/technical/football-technology/football-technologies-and-innovations-at-the-fifa-world-cup-2022/semi-automated-offside-technology",
+   "ref_slide": 232
+  },
+  {
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset",
+   "title": "Kodai Naraoka (Japan) v Anders Antonsen (Denmark), men's singles semi-final, PETRONAS Malaysia Open 2025 (HSBC BWF World Tour Super 1000, Kuala Lumpur): BWF TV's full-match video on YouTube; the 720p video of the BFMD dataset (Ding et al. 2026)",
+   "url": "https://www.youtube.com/watch?v=Bxhh21Rsk0E",
+   "ref_slide": 232
+  },
+  {
+   "key": "Xu+, NeurIPS2022",
+   "title": "ViTPose: Simple Vision Transformer Baselines for Human Pose Estimation",
+   "url": "https://arxiv.org/abs/2204.12484",
+   "ref_slide": 232
+  },
+  {
+   "key": "MMPose Contributors, 2020",
+   "title": "OpenMMLab Pose Estimation Toolbox and Benchmark",
+   "url": "https://github.com/open-mmlab/mmpose",
+   "ref_slide": 233
+  },
+  {
+   "key": "Video: London 2012 volleyball, from SportsMOT",
+   "title": "Great Britain v Bulgaria, men's volleyball, London 2012 Olympic Games, with the Games' score graphic: clip v_cC2mHWqMcjk_c007 of the SportsMOT dataset (Cui et al. 2023, CC BY-NC 4.0)",
+   "url": "https://github.com/MCG-NJU/SportsMOT",
+   "ref_slide": 233
+  },
+  {
+   "key": "Xu+, TPAMI2024",
+   "title": "ViTPose++: Vision Transformer for Generic Body Pose Estimation",
+   "url": "https://arxiv.org/abs/2212.04246",
+   "ref_slide": 233
+  },
+  {
+   "key": "Yeung+, CVsports2025",
+   "title": "AthletePose3D: A Benchmark Dataset for 3D Human Pose Estimation and Kinematic Validation in Athletic Movements",
+   "url": "https://arxiv.org/abs/2503.07499",
+   "ref_slide": 233
+  },
+  {
+   "key": "Photo: Steffen Prößdorf, CC BY-SA 4.0",
+   "title": "A radar speed gun measuring serves, volleyball, 1. Bundesliga Frauen, Erfurt, 15 February 2025 (Wikimedia Commons); cropped",
+   "url": "https://commons.wikimedia.org/wiki/File:2025-02-15_Volleyball,_1._Bundesliga_Frauen,_Schwarz-Weiss_Erfurt_-_1._VC_Wiesbaden_STP_8241.jpg",
+   "ref_slide": 233
+  },
+  {
+   "key": "Guinness World Records, 2023",
+   "title": "Fastest badminton hit (male): 565 km/h, Satwiksairaj Rankireddy, 14 April 2023",
+   "url": "https://www.guinnessworldrecords.com/world-records/92507-fastest-badminton-hit-male",
+   "ref_slide": 233
+  },
+  {
+   "key": "CNBC, 2023",
+   "title": "How Sony's Hawk-Eye works at the US Open: 12 tracking cameras a court, 340 frames a second",
+   "url": "https://www.cnbc.com/2023/09/09/how-sonys-hawk-eye-works-at-the-us-open.html",
+   "ref_slide": 234
+  },
+  {
+   "key": "FIFA, 2022",
+   "title": "Semi-automated offside technology: 12 tracking cameras, 29 data points per player, 50 Hz",
+   "url": "https://inside.fifa.com/technical/football-technology/football-technologies-and-innovations-at-the-fifa-world-cup-2022/semi-automated-offside-technology",
+   "ref_slide": 234
+  },
+  {
+   "key": "Video: Jung v Hong, Universiade 2017 tennis final, CTS, from the TrackNet dataset",
+   "title": "Jason Jung (Chinese Taipei) v Hong Seong-chan (Korea), men's singles final, 2017 Summer Universiade, Taipei: the CTS live broadcast, game 10, clip 6 of the TrackNet tennis dataset (Huang et al. 2019)",
+   "url": "https://arxiv.org/abs/1907.03698",
+   "ref_slide": 234
+  },
+  {
+   "key": "Video: Tai Tzu Ying v Marín, World Tour Finals, from TrackNetV2",
+   "title": "Tai Tzu Ying v Carolina Marín, women's singles, HSBC BWF World Tour Finals, Bangkok (the court and the score graphic): test match 3, rally 1_06_05 of the Shuttlecock Trajectory Dataset released with TrackNetV2 (Sun et al. 2020)",
+   "url": "https://hackmd.io/Nf8Rh1NrSrqNUzmO0sQKZw",
+   "ref_slide": 234
+  },
+  {
+   "key": "Huang+, AVSS2019",
+   "title": "TrackNet: A Deep Learning Network for Tracking High-speed and Tiny Objects in Sports Applications",
+   "url": "https://arxiv.org/abs/1907.03698",
+   "ref_slide": 234
+  },
+  {
+   "key": "Chang+, ICIP2026",
+   "title": "TrackNetV5: Robust Shuttlecock Tracking via Motion Prompts and Spatiotemporal Attentive Fusion",
+   "url": "https://github.com/gino6178/TrackNetV5",
+   "ref_slide": 234
+  },
+  {
+   "key": "Video: Stuttgart 2017 tennis, from TrackNet",
+   "title": "Maria Sharapova v Roberta Vinci, first round, Stuttgart 2017: the broadcast, game 8, clip 7 of the TrackNet tennis dataset (Huang et al. 2019)",
+   "url": "https://arxiv.org/abs/1907.03698",
+   "ref_slide": 235
+  },
+  {
+   "key": "Video: Australian Open badminton, from TrackNetV2",
+   "title": "Chou Tien Chen v Jonatan Christie, men's singles, Crown Group Australian Open, Sydney (the umpire's chair and the venue's scoreboard): test match 1, rally 2_03_10 of the Shuttlecock Trajectory Dataset released with TrackNetV2 (Sun et al. 2020)",
+   "url": "https://hackmd.io/Nf8Rh1NrSrqNUzmO0sQKZw",
+   "ref_slide": 235
+  },
+  {
+   "key": "Video: London 2012, from the Volleyball dataset",
+   "title": "USA v Italy, men's volleyball, London 2012 Olympic Games, with the Games' score graphic: video 35 of the Volleyball dataset (Ibrahim et al. 2016), with the ball labels of Perez et al. 2022",
+   "url": "https://github.com/mostafa-saad/deep-activity-rec",
+   "ref_slide": 235
+  },
+  {
+   "key": "Video: ISSIA-CNR soccer, fixed camera",
+   "title": "A professional soccer match filmed by six fixed full-HD stadium cameras for the ISSIA-CNR soccer dataset (D'Orazio et al. 2009), camera 6; the match is not named in the dataset's files",
+   "url": "https://pspagnolo.jimdofree.com/download/",
+   "ref_slide": 235
+  },
+  {
+   "key": "Sun+, ICPAI2020",
+   "title": "TrackNetV2: Efficient Shuttlecock Tracking Network",
+   "url": "https://doi.org/10.1109/ICPAI51961.2020.00023",
+   "ref_slide": 235
+  },
+  {
+   "key": "Tarashima+, BMVC2023",
+   "title": "Widely Applicable Strong Baseline for Sports Ball Detection and Tracking",
+   "url": "https://arxiv.org/abs/2311.05237",
+   "ref_slide": 235
+  },
+  {
+   "key": "Photo: Richard Matthews, CC BY 2.0",
+   "title": "Camera 1 before kick-off, South Africa v Uruguay, FIFA World Cup 2010 (Wikimedia Commons, 'On Cue'); cropped",
+   "url": "https://commons.wikimedia.org/wiki/File:On_Cue_(7142676531).jpg",
+   "ref_slide": 236
+  },
+  {
+   "key": "UEFA, 2025",
+   "title": "UEFA Stadium Infrastructure Regulations, Art. 33: the main camera platform, on the halfway line, 12 to 15 degrees to the centre spot",
+   "url": "https://documents.uefa.com/r/Technical-Regulations/UEFA-Stadium-Infrastructure-Regulations-Online",
+   "ref_slide": 236
+  },
+  {
+   "key": "Canon, DIGISUPER 100",
+   "title": "DIGISUPER 100: specifications (9.3 to 930 mm, zoom ratio 100x)",
+   "url": "https://asia.canon/en/business/digisuper-100/specification",
+   "ref_slide": 236
+  },
+  {
+   "key": "SVG, 2022",
+   "title": "FIFA World Cup 2022: overview of the match coverage plans (a standard plan of 42 cameras)",
+   "url": "https://www.sportsvideo.org/2022/11/18/fifa-world-cup-2022-overview-of-fifa-world-cup-match-coverage-plans",
+   "ref_slide": 236
+  },
+  {
+   "key": "Gutiérrez-Pérez & Agudo, CVsports2024",
+   "title": "No Bells, Just Whistles: Sports Field Registration by Leveraging Geometric Properties",
+   "url": "https://openaccess.thecvf.com/content/CVPR2024W/CVsports/html/Gutierrez-Perez_No_Bells_Just_Whistles_Sports_Field_Registration_by_Leveraging_Geometric_CVPRW_2024_paper.html",
+   "ref_slide": 236
+  },
+  {
+   "key": "Joos+, 2024",
+   "title": "TrackLab: a modular end-to-end framework for multi-object tracking and game state reconstruction",
+   "url": "https://github.com/TrackingLaboratory/tracklab",
+   "ref_slide": 236
+  },
+  {
+   "key": "Video: Luzern v Basel, Swiss Super League 2019, from SoccerNet-GSR's own demo",
+   "title": "FC Luzern v FC Basel, Swiss Super League, 30 March 2019, first half (sequence SNGS-025): the demo of the SoccerNet Game State Reconstruction release, its baseline's tracks, roles, numbers and minimap beside the ground truth",
+   "url": "https://github.com/SoccerNet/sn-gamestate",
+   "ref_slide": 237
+  },
+  {
+   "key": "Video: Barcelona v Paris SG, Champions League 2017, Canal+, from the SoccerNet dataset",
+   "title": "Barcelona 6-1 Paris SG, UEFA Champions League, 8 March 2017, second half 94:32-94:42, Canal+ broadcast; the 720p video of the SoccerNet dataset (Giancola et al. 2018; Deliège et al. 2021)",
+   "url": "https://www.soccer-net.org/",
+   "ref_slide": 237
+  },
+  {
+   "key": "Deliège+, CVsports2021",
+   "title": "SoccerNet-v2: A Dataset and Benchmarks for Holistic Understanding of Broadcast Soccer Videos",
+   "url": "https://arxiv.org/abs/2011.13367",
+   "ref_slide": 237
+  },
+  {
+   "key": "Mkhallati+, CVsports2023",
+   "title": "SoccerNet-Caption: Dense Video Captioning for Soccer Broadcasts Commentaries",
+   "url": "https://arxiv.org/abs/2304.04565",
+   "ref_slide": 237
+  },
+  {
+   "key": "Giancola+, CVsports2018",
+   "title": "SoccerNet: A Scalable Dataset for Action Spotting in Soccer Videos",
+   "url": "https://arxiv.org/abs/1804.04527",
+   "ref_slide": 237
+  },
+  {
+   "key": "Video: Quan Hongchan, Paris 2024 Olympics, from the Olympics Aquatics YouTube channel",
+   "title": "Quan Hongchan (China), her last dive of the women's 10 m platform final, Olympic Games Paris 2024: the Olympic broadcast 'Women's 10m Platform Final | Paris Replays' on the Olympics Aquatics YouTube channel, 1:17:23-1:17:27",
+   "url": "https://www.youtube.com/watch?v=75v6Je9rqSw",
+   "ref_slide": 238
+  },
+  {
+   "key": "Hong+, ECCV2022",
+   "title": "Spotting Temporally Precise, Fine-Grained Events in Video",
+   "url": "https://arxiv.org/abs/2207.10213",
+   "ref_slide": 238
+  },
+  {
+   "key": "Xu+, CVPR2022",
+   "title": "FineDiving: A Fine-grained Dataset for Procedure-aware Action Quality Assessment",
+   "url": "https://arxiv.org/abs/2204.03646",
+   "ref_slide": 238
+  },
+  {
+   "key": "Liu+, AAAI2021",
+   "title": "Temporal Segmentation of Fine-grained Semantic Action: A Motion-Centered Figure Skating Dataset",
+   "url": "https://ojs.aaai.org/index.php/AAAI/article/view/16314",
+   "ref_slide": 238
+  },
+  {
+   "key": "Videos: BWF TV, FIFA, CBS, Japanese TV, Wimbledon, Olympics Aquatics, NBCSN",
+   "title": "Seven clips, in the film's order: badminton, Naraoka v Antonsen, Malaysia Open 2025 semi-final, BWF TV (BFMD; youtube.com/watch?v=Bxhh21Rsk0E); soccer, Argentina v Croatia, World Cup 2022 semi-final, FIFA's international feed (WorldPose, ARG_CRO_220001); basketball, Wichita State v Kentucky, NCAA tournament 2014, CBS (SportsMOT, v_00HRwkvvjtQ_c001); volleyball, Japan v Canada, friendly 2019, Japanese television (SportsMOT, v_0kUtTtmLaJA_c004); tennis, Halep v S. Williams, Wimbledon 2019 final (E2E-Spot's tennis data; youtube.com/watch?v=fduc5bZx3ss); diving, Quan Hongchan, Paris 2024, Olympics Aquatics (youtube.com/watch?v=75v6Je9rqSw); ice hockey, Carolina at Boston, 2019 NHL playoffs, NBCSN (McGill Hockey Player Tracking Dataset, CAR_VS_BOS_2019_002)",
+   "url": null,
+   "ref_slide": 239
+  },
+  {
+   "key": "Carreira & Zisserman, CVPR2017",
+   "title": "Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset",
+   "url": "https://arxiv.org/abs/1705.07750",
+   "ref_slide": 239
+  },
+  {
+   "key": "Kay+, arXiv2017",
+   "title": "The Kinetics Human Action Video Dataset",
+   "url": "https://arxiv.org/abs/1705.06950",
+   "ref_slide": 239
+  },
+  {
+   "key": "Qwen3.5, 2026",
+   "title": "Qwen3.5-9B: a vision-language model (model card, Qwen team, Alibaba Cloud)",
+   "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+   "ref_slide": 239
+  },
+  {
+   "key": "Chang, CVsports2026",
+   "title": "BST: Badminton Stroke-type Transformer for Skeleton-based Action Recognition in Racket Sports",
+   "url": "https://openaccess.thecvf.com/content/CVPR2026W/CVsports/html/Chang_BST_Badminton_Stroke-type_Transformer_for_Skeleton-based_Action_Recognition_in_Racket_CVPRW_2026_paper.html",
+   "ref_slide": 240
+  },
+  {
+   "key": "Ding+, CVsports2026",
+   "title": "BFMD: A Full-Match Badminton Dense Dataset for Dense Shot Captioning",
+   "url": "https://ning-d.github.io/BFMD-Dataset/",
+   "ref_slide": 240
+  },
+  {
+   "key": "Shao+, CVPR2020",
+   "title": "FineGym: A Hierarchical Video Dataset for Fine-grained Action Understanding",
+   "url": "https://arxiv.org/abs/2004.06704",
+   "ref_slide": 240
+  },
+  {
+   "key": "Photo: Sandro Halank, CC BY-SA 4.0",
+   "title": "German Figure Skating Championships, Oberstdorf, 13 December 2025: an Axel, take-off and flight (Wikimedia Commons); cropped",
+   "url": "https://commons.wikimedia.org/wiki/File:2025-12-13_Deutsche_Meisterschaften_im_Eiskunstlaufen_2026_in_Oberstdorf_by_Sandro_Halank%E2%80%93681.jpg",
+   "ref_slide": 240
+  },
+  {
+   "key": "ISU, 2026",
+   "title": "International Skating Union: Figure Skating Jumps Explained (29 July 2026)",
+   "url": "https://www.isu-skating.com/en/figure-skating/news/figure-skating-jumps-explained/",
+   "ref_slide": 240
+  },
+  {
+   "key": "Video: Halep v S. Williams, Wimbledon 2019 final, from E2E-Spot's tennis data",
+   "title": "Simona Halep v Serena Williams, Wimbledon 2019 ladies' singles final, Centre Court, second set: the full-match video on YouTube whose id E2E-Spot's tennis data lists (Hong et al. 2022), 52:53-52:58",
+   "url": "https://www.youtube.com/watch?v=fduc5bZx3ss",
+   "ref_slide": 241
+  },
+  {
+   "key": "Video: Brazil v Russia, London 2012 Olympics, from the Volleyball dataset",
+   "title": "Brazil v Russia, men's volleyball, London 2012 Olympic Games, first set at 17-17 (the score graphic): test video 37 of the Volleyball dataset (Ibrahim et al. 2016); which of the two matches of these teams at London 2012 it is, is not recorded",
+   "url": "https://github.com/mostafa-saad/deep-activity-rec",
+   "ref_slide": 241
+  },
+  {
+   "key": "Ibrahim+, CVPR2016",
+   "title": "A Hierarchical Deep Temporal Model for Group Activity Recognition",
+   "url": "https://arxiv.org/abs/1511.06040",
+   "ref_slide": 241
+  },
+  {
+   "key": "Fujii, LFA-FG2026",
+   "title": "Keisuke Fujii, tutorial at LFA-FG 2026 (figures and clips reproduced with permission)",
+   "url": "https://sites.google.com/view/lfa-fg2026/",
+   "ref_slide": 241
+  },
+  {
+   "key": "Yan+, ECCV2020",
+   "title": "Social Adaptive Module for Weakly-supervised Group Activity Recognition",
+   "url": "https://arxiv.org/abs/2007.09470",
+   "ref_slide": 241
+  },
+  {
+   "key": "Li+, ICCV2021",
+   "title": "MultiSports: A Multi-Person Video Dataset of Spatio-Temporally Localized Sports Actions",
+   "url": "https://arxiv.org/abs/2105.07404",
+   "ref_slide": 241
+  },
+  {
+   "key": "Omi+, VISAPP2025",
+   "title": "Action Tube Generation by Person Query Matching for Spatio-Temporal Action Detection",
+   "url": "https://arxiv.org/abs/2503.12969",
+   "ref_slide": 242
+  },
+  {
+   "key": "Han+, CVPR2022",
+   "title": "Dual-AI: Dual-path Actor Interaction Learning for Group Activity Recognition",
+   "url": "https://arxiv.org/abs/2204.02148",
+   "ref_slide": 242
+  },
+  {
+   "key": "Demirel & Ozkan, ICIP2024",
+   "title": "DECOMPL: Decompositional Learning with Attention Pooling for Group Activity Recognition from a Single Volleyball Image",
+   "url": "https://arxiv.org/abs/2303.06439",
+   "ref_slide": 242
+  },
+  {
+   "key": "Video: Barcelona v Malaga, LaLiga 2016, beIN Sports, from the SoccerNet dataset",
+   "title": "Barcelona 0-0 Málaga, LaLiga 2016-17, 19 November 2016, Camp Nou, second half: Diego Llorente's challenge on Neymar, the live camera and the close-up replay; beIN Sports (beIN LaLiga) broadcast; the 720p video of the SoccerNet dataset, a SoccerNet-MVFoul test action (Held et al. 2023)",
+   "url": "https://www.soccer-net.org/",
+   "ref_slide": 242
+  },
+  {
+   "key": "Held+, CVsports2023",
+   "title": "VARS: Video Assistant Referee System for Automated Soccer Decision Making from Multiple Views",
+   "url": "https://arxiv.org/abs/2304.04617",
+   "ref_slide": 242
+  },
+  {
+   "key": "Photo: SounderBruce, CC BY-SA 4.0",
+   "title": "An MLS referee at the pitchside monitor, Seattle Sounders v Sporting Kansas City, 2018 (Wikimedia Commons); cropped",
+   "url": "https://commons.wikimedia.org/wiki/File:Baldomero_Toledo_checks_VAR_-_Seattle_Sounders_vs._Sporting_Kansas_City.jpg",
+   "ref_slide": 242
+  },
+  {
+   "key": "IFAB, Laws of the Game 2026/27",
+   "title": "The IFAB: Laws of the Game 2026/27, Video assistant referee (VAR) protocol",
+   "url": "https://www.theifab.com/laws/latest/video-assistant-referee-var-protocol/",
+   "ref_slide": 243
+  },
+  {
+   "key": "FIFA, 2022",
+   "title": "FIFA: Video Assistant Referee (VAR), FIFA World Cup 2022 (updated 8 December 2022)",
+   "url": "https://inside.fifa.com/innovation/world-cup-2022/video-assistant-referee-var",
+   "ref_slide": 243
+  },
+  {
+   "key": "Photo: Tadeáš Bednarz, CC BY-SA 4.0",
+   "title": "Referee Jorgen Burchardt shows a red card, Czech Republic v Greece, U21, 10 October 2019 (Wikimedia Commons); cropped",
+   "url": "https://commons.wikimedia.org/wiki/File:Pavel_Buchta,_Konstantinos_Dimitriou_%26_Jorgen_Burchardt_(RedC),_U21_CZE-GRE_2019-10-10.jpg",
+   "ref_slide": 243
+  },
+  {
+   "key": "IFAB, Laws of the Game, Law 12",
+   "title": "The IFAB: Laws of the Game, Law 12 Fouls and Misconduct (read 7 December 2026)",
+   "url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+   "ref_slide": 243
+  },
+  {
+   "key": "Ren+, NeurIPS2015",
+   "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+   "url": "https://arxiv.org/abs/1506.01497",
+   "ref_slide": 243
+  },
+  {
+   "key": "Video: Liverpool v Chelsea, Premier League 2017, BT Sport, from the SoccerNet dataset",
+   "title": "Liverpool 1-1 Chelsea, Premier League, 31 January 2017, first half 23:06-24:13, BT Sport broadcast with its English commentary; the 720p video of the SoccerNet dataset (Giancola et al. 2018; Deliège et al. 2021)",
+   "url": "https://www.soccer-net.org/",
+   "ref_slide": 243
+  },
+  {
+   "key": "Gautam+, ISM2024",
+   "title": "SoccerNet-Echoes: A Soccer Game Audio Commentary Dataset",
+   "url": "https://arxiv.org/abs/2405.07354",
+   "ref_slide": 244
+  },
+  {
+   "key": "Video: Barcelona v Paris SG, Champions League 2014, beIN Sports, from the SoccerNet dataset",
+   "title": "Barcelona 3-1 Paris SG, UEFA Champions League group stage, 10 December 2014, Camp Nou, first half 14:31-14:51 (Paris SG's first goal), beIN Sports broadcast with its English commentary; the 720p video of the SoccerNet dataset",
+   "url": "https://www.soccer-net.org/",
+   "ref_slide": 244
+  },
+  {
+   "key": "Rao+, EMNLP2024",
+   "title": "MatchTime: Towards Automatic Soccer Game Commentary Generation",
+   "url": "https://arxiv.org/abs/2406.18530",
+   "ref_slide": 244
+  },
+  {
+   "key": "Video: West Ham v Man City, Premier League 2016, Sky Sports, from the SoccerNet dataset",
+   "title": "West Ham 2-2 Manchester City, Premier League, 23 January 2016, first half 7:18-7:52, Sky Sports broadcast with its English commentary; the 720p video of the SoccerNet dataset (game of SoccerNet-XFoul valid action 46)",
+   "url": "https://www.soccer-net.org/",
+   "ref_slide": 244
+  },
+  {
+   "key": "Held+, CVsports2024",
+   "title": "X-VARS: Introducing Explainability in Football Refereeing with Multi-Modal Large Language Models",
+   "url": "https://arxiv.org/abs/2404.06332",
+   "ref_slide": 244
+  },
+  {
+   "key": "Li+, IJCV2026",
+   "title": "Sports-QA: A Large-Scale Video Question Answering Benchmark for Complex and Professional Sports",
+   "url": "https://arxiv.org/abs/2401.01505",
+   "ref_slide": 244
+  },
+  {
+   "key": "Rao+, ACMMM2025",
+   "title": "Multi-Agent System for Comprehensive Soccer Understanding (SoccerAgent, SoccerBench)",
+   "url": "https://arxiv.org/abs/2505.03735",
+   "ref_slide": 245
+  },
+  {
+   "key": "Xia+, ICLR2026",
+   "title": "SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports",
+   "url": "https://arxiv.org/abs/2511.06499",
+   "ref_slide": 245
+  },
+  {
+   "key": "Video: Hamburger SV v Dortmund, Bundesliga 2016, Sky Sport, from the SoccerNet dataset",
+   "title": "Hamburger SV 2-5 Borussia Dortmund, Bundesliga, 5 November 2016, Volksparkstadion, a still at 80:55, Sky Sport broadcast; a frame of the 720p video of the SoccerNet dataset, as SoccerBench uses it (question q6); the two photographs before it are SoccerBench's own materials (question q4), whose source the benchmark does not give",
+   "url": "https://www.soccer-net.org/",
+   "ref_slide": 245
+  },
+  {
+   "key": "You+, ACMMM2025",
+   "title": "TimeSoccer: An End-to-End Multimodal Large Language Model for Soccer Commentary Generation",
+   "url": "https://arxiv.org/abs/2504.17365",
+   "ref_slide": 245
+  },
+  {
+   "key": "Ding+, MMSports2026",
+   "title": "BadmintonQA: A Long-Video Question Answering Dataset on Full Badminton Matches",
+   "url": "https://doi.org/10.1145/3841455.3841526",
+   "ref_slide": 245
+  },
+  {
+   "key": "Photo: Supporterhéninois, CC0",
+   "title": "Two TV commentators at RC Lens v Girondins de Bordeaux, Ligue 1, 19 September 2020 (Wikimedia Commons); cropped",
+   "url": "https://commons.wikimedia.org/wiki/File:Lens_-_Girondins_de_Bordeaux_(19-09-2020)_49.jpg",
+   "ref_slide": 245
+  },
+  {
+   "key": "Trouvain, ICPhS2011",
+   "title": "J. Trouvain: Between excitement and triumph – live football commentaries in radio vs. TV, Proc. ICPhS XVII, Hong Kong, 2011",
+   "url": "https://www.internationalphoneticassociation.org/icphs-proceedings/ICPhS2011/OnlineProceedings/RegularSession/Trouvain/Trouvain.pdf",
+   "ref_slide": 246
+  },
+  {
+   "key": "Chen+, CVPR2025",
+   "title": "LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale",
+   "url": "https://arxiv.org/abs/2504.16030",
+   "ref_slide": 246
+  },
+  {
+   "key": "IBM, 2023",
+   "title": "IBM Newsroom: IBM Brings Generative AI Commentary and Hole-by-Hole Player Predictions to the Masters Digital Experience, 28 March 2023",
+   "url": "https://newsroom.ibm.com/2023-03-28-IBM-Brings-Generative-AI-Commentary-and-Hole-by-Hole-Player-Predictions-to-the-Masters-Digital-Experience",
+   "ref_slide": 246
+  },
+  {
+   "key": "Video: Warriors v Rockets, 2025 NBA playoffs, TNT, from LiveCC's own demo",
+   "title": "Golden State Warriors at Houston Rockets, 2025 NBA playoffs, first round, Game 1, TNT: the clip 'NBA Playoffs (Apr 21)' of the LiveCC project page, with LiveCC-7B-Instruct's words and the authors' text-to-speech voice",
+   "url": "https://showlab.github.io/livecc/",
+   "ref_slide": 246
+  },
+  {
+   "key": "Video: Chelsea v Liverpool, Premier League 2016, Sky Sports, from the SoccerNet dataset",
+   "title": "Chelsea 1-2 Liverpool, Premier League, 16 September 2016, Stamford Bridge, first half 16:18-16:20 and 30:32-30:37, Sky Sports broadcast, shown without sound; the 720p video of the SoccerNet dataset as released for the SoccerNet 2027 streaming question answering challenge (test game 2)",
+   "url": "https://www.soccer-net.org/",
+   "ref_slide": 246
+  },
+  {
+   "key": "SoccerNet, 2027",
+   "title": "SoccerNet 2027 Challenges: Streaming Visual Question Answering (SN-VQA-2027)",
+   "url": "https://www.soccer-net.org/challenges/2027",
+   "ref_slide": 247
+  },
+  {
+   "key": "MatchLive baseline, 2026",
+   "title": "MatchLive: a streaming baseline for the SoccerNet 2027 Streaming VQA challenge",
+   "url": "https://github.com/Becomebright/MatchLive-baseline",
+   "ref_slide": 247
+  },
+  {
+   "key": "Rao+, CVPR2025",
+   "title": "Towards Universal Soccer Video Understanding (UniSoccer)",
+   "url": "https://arxiv.org/abs/2412.01820",
+   "ref_slide": 247
+  },
+  {
+   "key": "Yang+, CVPR2026",
+   "title": "SoccerMaster: A Vision Foundation Model for Soccer Understanding",
+   "url": "https://arxiv.org/abs/2512.11016",
+   "ref_slide": 247
+  },
+  {
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose",
+   "title": "France 2-0 Morocco, FIFA World Cup 2022 semi-final, 14 December 2022, the 5th minute: FIFA's international feed and the players' 3D positions of the WorldPose dataset (sequence FRA_MOR_220401), used under its licence",
+   "url": "https://eth-ait.github.io/WorldPoseDataset/",
+   "ref_slide": 247
+  },
+  {
+   "key": "Spearman+, SSAC2017",
+   "title": "Physics-Based Modeling of Pass Probabilities in Soccer (pitch control)",
+   "url": null,
+   "ref_slide": 247
+  },
+  {
+   "key": "Shaw, FoT2020",
+   "title": "LaurieOnTracking: pitch control and expected possession value (EPV) for tracking data, Friends of Tracking (the code run on the World Cup moment)",
+   "url": "https://github.com/Friends-of-Tracking-Data-FoTD/LaurieOnTracking",
+   "ref_slide": 247
+  },
+  {
+   "key": "Photo: Explicit, CC BY-SA 4.0",
+   "title": "A tracking vest under the match shirt, FC Seoul v FC Anyang, K League 1, 31 August 2025 (Wikimedia Commons); cropped",
+   "url": "https://commons.wikimedia.org/wiki/File:250831_FC_%EC%84%9C%EC%9A%B8_vs_%EC%95%88%EC%96%91_(Jesse_Lingard)_3.jpg",
+   "ref_slide": 248
+  },
+  {
+   "key": "Beato+, FrontPhysiol2018",
+   "title": "M. Beato, G. Coratella, A. Stiff, A. Dello Iacono: The Validity and Between-Unit Variability of GNSS Units (STATSports Apex 10 and 18 Hz) for Measuring Distance and Peak Speed in Team Sports, Frontiers in Physiology 9:1288, 2018",
+   "url": "https://doi.org/10.3389/fphys.2018.01288",
+   "ref_slide": 248
+  },
+  {
+   "key": "Linke+, PLOSONE2020",
+   "title": "D. Linke, D. Link, M. Lames: Football-specific validity of TRACAB's optical video tracking systems, PLOS ONE 15(3): e0230179, 2020",
+   "url": "https://doi.org/10.1371/journal.pone.0230179",
+   "ref_slide": 248
+  },
+  {
+   "key": "Ding+, MMSports2025",
+   "title": "Shot2Tactic-Caption: Multi-Scale Captioning of Badminton Videos for Tactical Understanding",
+   "url": "https://arxiv.org/abs/2510.14617",
+   "ref_slide": 248
+  },
+  {
+   "key": "Wang+, KDD2023",
+   "title": "ShuttleSet: A Human-Annotated Stroke-Level Singles Dataset for Badminton Tactical Analysis",
+   "url": "https://arxiv.org/abs/2306.04948",
+   "ref_slide": 248
+  },
+  {
+   "key": "Data: NBA SportVU tracking 2015-16, from LED",
+   "title": "One scene of the NBA's SportVU player tracking data of the 2015-16 season as released with LED (Mao et al. 2023, scene 6581 of its test file), positions only, drawn on a court; the game is not given",
+   "url": "https://github.com/MediaBrain-SJTU/LED",
+   "ref_slide": 248
+  },
+  {
+   "key": "Mao+, CVPR2023",
+   "title": "Leapfrog Diffusion Model for Stochastic Trajectory Prediction",
+   "url": "https://arxiv.org/abs/2303.10895",
+   "ref_slide": 249
+  },
+  {
+   "key": "Capellera+, ICLR2026",
+   "title": "JointDiff: Bridging Continuous and Discrete in Multi-Agent Trajectory Generation",
+   "url": "https://arxiv.org/abs/2509.22522",
+   "ref_slide": 249
+  },
+  {
+   "key": "Fernández+, SSAC2019",
+   "title": "Decomposing the Immeasurable Sport: A deep learning expected possession value framework for soccer",
+   "url": "http://www.lukebornn.com/papers/fernandez_ssac_2019.pdf",
+   "ref_slide": 249
+  },
+  {
+   "key": "Teranishi+, MLSA2022",
+   "title": "Evaluation of creating scoring opportunities for teammates in soccer via trajectory prediction (C-OBSO)",
+   "url": "https://arxiv.org/abs/2206.01899",
+   "ref_slide": 249
+  },
+  {
+   "key": "Wang+, NatCommun2024",
+   "title": "TacticAI: an AI assistant for football tactics",
+   "url": "https://www.nature.com/articles/s41467-024-45965-x",
+   "ref_slide": 249
+  },
+  {
+   "key": "Xu+, 2026",
+   "title": "TacticGen: Grounding Adaptable and Scalable Generation of Football Tactics",
+   "url": "https://arxiv.org/abs/2604.18210",
+   "ref_slide": 249
+  },
+  {
+   "key": "Qin+, 2026",
+   "title": "R2D-RL: A RoboCup 2D Soccer Environment for Multi-Agent Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2606.18786",
+   "ref_slide": 249
+  },
+  {
+   "key": "Wen+, CVPR2026",
+   "title": "TacSIm: A Dataset and Benchmark for Football Tactical Style Imitation",
+   "url": "https://arxiv.org/abs/2603.25199",
+   "ref_slide": 249
+  },
+  {
+   "key": "Kurach+, AAAI2020",
+   "title": "Google Research Football: A Novel Reinforcement Learning Environment",
+   "url": "https://arxiv.org/abs/1907.11180",
+   "ref_slide": 250
+  },
+  {
+   "key": "Wang+, ECMLPKDD2024",
+   "title": "Offline Imitation of Badminton Player Behavior via Experiential Contexts and Brownian Motion (RallyNet)",
+   "url": "https://arxiv.org/abs/2403.12406",
+   "ref_slide": 250
+  },
+  {
+   "key": "Video: Lee v Lanier, All England Open 2025, BWF TV, from the BFMD dataset",
+   "title": "Lee Chia Hao (Chinese Taipei) v Alex Lanier (France), men's singles semi-final, YONEX All England Open 2025: BWF TV's full-match video on YouTube; the 720p video of the BFMD dataset (Ding et al. 2026)",
+   "url": "https://www.youtube.com/watch?v=L7fSFiWnwRk",
+   "ref_slide": 250
+  },
+  {
+   "key": "Qin+, 2025",
+   "title": "SoccerSynth-Detection: A Synthetic Dataset for Soccer Player Detection",
+   "url": "https://arxiv.org/abs/2501.09281",
+   "ref_slide": 250
+  },
+  {
+   "key": "Cioppa+, CVsports2022",
+   "title": "SoccerNet-Tracking: Multiple Object Tracking Dataset and Benchmark in Soccer Videos",
+   "url": "https://arxiv.org/abs/2204.06918",
+   "ref_slide": 250
+  },
+  {
+   "key": "HELIOS2025 vs YuShan2025",
+   "title": "RoboCup 2025 Soccer Simulation 2D League final, HELIOS2025 vs YuShan2025 (RoboCup Soccer Simulation 2D awards page)",
+   "url": "https://ssim.robocup.org/soccer-simulation-2d/2d-awards/",
+   "ref_slide": 250
+  },
+  {
+   "key": "Boosted HTWK vs TH-MOS",
+   "title": "RoboCup 2025 Humanoid League KidSize final, Boosted HTWK vs TH-MOS, 11:0 (RoboCup 2025 Humanoid League schedule and results)",
+   "url": "https://humanoid.robocup.org/robocup-2025/schedule-and-results-rc-hl-2025/",
+   "ref_slide": 250
+  },
+  {
+   "key": "Fujii+, SIGSPATIAL2022",
+   "title": "Estimating counterfactual treatment outcomes over time in multi-vehicle simulation",
+   "url": "https://doi.org/10.1145/3557915.3560941",
+   "ref_slide": 251
+  },
+  {
+   "key": "Fujii+, TNNLS2024",
+   "title": "Estimating Counterfactual Treatment Outcomes Over Time in Complex Multiagent Scenarios",
+   "url": "https://arxiv.org/abs/2206.01900",
+   "ref_slide": 251
+  },
+  {
+   "key": "BBC Sport / FIFA, 2026",
+   "title": "FIFA World Cup 2026: full-match 3D reconstruction from 16 optical cameras and a connected ball (via Fujii)",
+   "url": "https://inside.fifa.com/innovation/news/offside-decisions-referee-body-cams-innovation-world-cup-2026",
+   "ref_slide": 251
+  },
+  {
+   "key": "this tutorial: paper trends",
+   "title": "Sports video papers 2017–2026: every CVsports, MMSports and CV4WS paper, sports papers of CVPR/ICCV/ECCV/WACV/ACCV; titles, tags and charts",
+   "url": null,
+   "ref_slide": 251
+  },
+  {
+   "key": "Cioppa+, SciData2022",
+   "title": "Scaling up SoccerNet with Multi-View Spatial Localization and Re-Identification",
+   "url": "https://doi.org/10.1038/s41597-022-01469-1",
+   "ref_slide": 251
+  },
+  {
+   "key": "SoccerNet, 2026",
+   "title": "SN-VQA-2026: the SoccerNet 2026 Visual Question Answering challenge (dataset card, CC BY-SA 4.0)",
+   "url": "https://huggingface.co/datasets/SoccerNet/SN-VQA-2026",
+   "ref_slide": 251
+  },
+  {
+   "key": "Giancola+, 2026",
+   "title": "SoccerNet 2026 Challenges Results",
+   "url": "https://arxiv.org/abs/2607.07320",
+   "ref_slide": 251
+  },
+  {
+   "key": "Video: Chou v Kunlavut, Indonesia Open 2025, BWF TV, from the BFMD dataset",
+   "title": "Chou Tien Chen (Chinese Taipei) v Kunlavut Vitidsarn (Thailand), men's singles semi-final, KAPAL API Indonesia Open 2025, Jakarta: BWF TV's full-match video on YouTube; the 720p video of the BFMD dataset (Ding et al. 2026)",
+   "url": "https://www.youtube.com/watch?v=ISFs9Gku1LA",
+   "ref_slide": 252
+  },
+  {
+   "key": "Videos: ISU, Fox Cricket, Union Athletics, Beach Volleyball World, Henley Royal Regatta, Combat Challenge, from LiveSports-3K",
+   "title": "Six YouTube videos of the LiveSports-3K benchmark (Chen et al. 2025), in the film's order: figure skating, ISU Junior Grand Prix Linz 2018 (youtube.com/watch?v=-O7TYj-fq78); cricket, Adelaide Strikers v Hobart Hurricanes, Big Bash League 2019-20, Fox Cricket, in cricket.com.au's compilation (a8e8eHN0qxg); lacrosse, Union at RPI 2019, Union Athletics (5DrJu6-p7_U); beach volleyball, World Championships Hamburg 2019, Beach Volleyball World (rMeTGyfzMoA); rowing, Henley Royal Regatta 2019, Fawley Challenge Cup (I4q8ff8EZfc); MMA, Caged Steel 24, the Combat Challenge channel (RJq3jgg94cQ)",
+   "url": "https://huggingface.co/datasets/stdKonjac/LiveSports-3K",
+   "ref_slide": 252
+  },
+  {
+   "key": "Habel+, MMSports2022",
+   "title": "CLIP-ReIdent: Contrastive Training for Player Re-Identification",
+   "url": "https://arxiv.org/abs/2303.11855",
+   "ref_slide": 252
+  },
+  {
+   "key": "Krishna+, ICCV2017",
+   "title": "Dense-Captioning Events in Videos",
+   "url": "https://arxiv.org/abs/1705.00754",
+   "ref_slide": 252
+  },
+  {
+   "key": "Ochin+, CVIU2026",
+   "title": "FOOTPASS: A Multi-Modal Multi-Agent Tactical Context Dataset for Play-by-Play Action Spotting in Soccer Broadcast Videos",
+   "url": "https://doi.org/10.1016/j.cviu.2026.104790",
+   "ref_slide": 252
+  },
+  {
+   "key": "Scott+, CVsports2024",
+   "title": "TeamTrack: A Dataset for Multi-Sport Multi-Object Tracking in Full-pitch Videos",
+   "url": "https://arxiv.org/abs/2404.13868",
+   "ref_slide": 253
+  },
+  {
+   "key": "Xia+, ICLR2025",
+   "title": "SPORTU: A Comprehensive Sports Understanding Benchmark for Multimodal Large Language Models",
+   "url": "https://arxiv.org/abs/2410.08474",
+   "ref_slide": 253
+  },
+  {
+   "key": "Data: Metrica Sports sample game 2",
+   "title": "Metrica Sports' open sample tracking and event data, sample game 2 (anonymised), positions only, drawn on a pitch",
+   "url": "https://github.com/metrica-sports/sample-data",
+   "ref_slide": 253
+  },
+  {
+   "key": "Cao+, 2026",
+   "title": "Towards Temporal Compositional Reasoning in Long-Form Sports Videos (Chain-of-Time)",
+   "url": "https://arxiv.org/abs/2604.22226",
+   "ref_slide": 253
+  },
+  {
+   "key": "Ding+, ACCV2026 (Oral)",
+   "title": "EviGraph: Evidence-Graph Frame Selection for Long-Video Question Answering",
+   "url": null,
+   "ref_slide": 253
+  },
+  {
+   "key": "Du+, 2026",
+   "title": "Counterfactual Reasoning for Fine-Grained Evidence Disentanglement in VideoQA (CREDiT)",
+   "url": "https://arxiv.org/abs/2606.09181",
+   "ref_slide": 253
+  },
+  {
+   "key": "Felsen+, ECCV2018",
+   "title": "Where Will They Go? Predicting Fine-Grained Adversarial Multi-Agent Motion using Conditional Variational Autoencoders",
+   "url": "https://openaccess.thecvf.com/content_ECCV_2018/html/Panna_Felsen_Where_Will_They_ECCV_2018_paper.html",
+   "ref_slide": 253
+  },
+  {
+   "key": "Yeh+, CVPR2019",
+   "title": "Diverse Generation for Multi-Agent Sports Games",
+   "url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Yeh_Diverse_Generation_for_Multi-Agent_Sports_Games_CVPR_2019_paper.html",
+   "ref_slide": 254
+  },
+  {
+   "key": "Yang+, ICCV2025",
+   "title": "SMGDiff: Soccer Motion Generation using Diffusion Probabilistic Models",
+   "url": "https://arxiv.org/abs/2411.16216",
+   "ref_slide": 254
+  },
+  {
+   "key": "Lucey+, CVPR2013",
+   "title": "Representing and Discovering Adversarial Team Behaviors Using Player Roles",
+   "url": "https://openaccess.thecvf.com/content_cvpr_2013/html/Lucey_Representing_and_Discovering_2013_CVPR_paper.html",
+   "ref_slide": 254
+  },
+  {
+   "key": "Alcorn & Nguyen, 2021",
+   "title": "baller2vec: A Multi-Entity Transformer For Multi-Agent Spatiotemporal Modeling",
+   "url": "https://arxiv.org/abs/2102.03291",
+   "ref_slide": 254
+  },
+  {
+   "key": "Decroos+, KDD2019",
+   "title": "Actions Speak Louder than Goals: Valuing Player Actions in Soccer (VAEP)",
+   "url": "https://arxiv.org/abs/1802.07127",
+   "ref_slide": 254
+  },
+  {
+   "key": "Iwashita+, MLSA2025",
+   "title": "Evaluating Movement Initiation Timing in Ultimate Frisbee via Temporal Counterfactuals",
+   "url": "https://arxiv.org/abs/2508.17611",
+   "ref_slide": 254
+  },
+  {
+   "key": "Yeung+, ComplexIntellSyst2025",
+   "title": "OpenSTARLab: Open Approach for Spatio-Temporal Agent Data Analysis in Soccer",
+   "url": "https://arxiv.org/abs/2502.02785",
+   "ref_slide": 254
+  },
+  {
+   "key": "Shin+, CVPR2024",
+   "title": "WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion",
+   "url": "https://wham.is.tue.mpg.de/",
+   "ref_slide": 255
+  },
+  {
+   "key": "Kerbl+, TOG2023",
+   "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+   "url": "https://doi.org/10.1145/3592433",
+   "ref_slide": 255
+  },
+  {
+   "key": "Huang+, TOG2025",
+   "title": "Echoes of the Coliseum: Towards 3D Live Streaming of Sports Events",
+   "url": "https://humansensinglab.github.io/basket-multiview",
+   "ref_slide": 255
+  },
+  {
+   "key": "Chandrasegaran+, NeurIPS2024",
+   "title": "HourVideo: 1-Hour Video-Language Understanding",
+   "url": "https://arxiv.org/abs/2411.04998",
+   "ref_slide": 255
+  },
+  {
+   "key": "OpenAI, Sora 2, 2025",
+   "title": "",
+   "url": "https://openai.com/index/sora-2/",
+   "ref_slide": 255
+  },
+  {
+   "key": "Hu+, arXiv2025",
+   "title": "Animate Anyone 2: High-Fidelity Character Image Animation with Environment Affordance",
+   "url": "https://humanaigc.github.io/animate-anyone-2/",
+   "ref_slide": 255
+  },
+  {
+   "key": "Somayazulu+, ECCV2026",
+   "title": "ExpertEdit: Learning Skill-Aware Motion Editing from Expert Videos",
+   "url": "https://vision.cs.utexas.edu/projects/expert_edit/",
+   "ref_slide": 255
+  },
+  {
+   "key": "Menapace+, TOG2024",
+   "title": "Promptable Game Models: Text-Guided Game Simulation via Masked Diffusion Models",
+   "url": "https://snap-research.github.io/promptable-game-models/",
+   "ref_slide": 255
+  },
+  {
+   "key": "Ashutosh+, CVPR2025",
+   "title": "ExpertAF: Expert Actionable Feedback from Video",
+   "url": "https://vision.cs.utexas.edu/projects/ExpertAF/",
+   "ref_slide": 255
+  },
+  {
+   "key": "Assran+, arXiv2025",
+   "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+   "url": "https://arxiv.org/abs/2506.09985",
+   "ref_slide": 256
+  },
+  {
+   "key": "Pan+, arXiv2026",
+   "title": "SVI-Bench: A Dynamic Microworld for Strategic Video Intelligence",
+   "url": "https://arxiv.org/abs/2605.31529",
+   "ref_slide": 256
+  },
+  {
+   "key": "Xiang+, NeurIPS2026",
+   "title": "HumanScore: Benchmarking Human Motions in Generated Videos",
+   "url": "https://cs.stanford.edu/~xtiange/projects/humanscore/",
+   "ref_slide": 256
+  },
+  {
+   "key": "Chefer+, ICML2025",
+   "title": "VideoJAM: Joint Appearance-Motion Representations for Enhanced Motion Generation in Video Models",
+   "url": "https://hila-chefer.github.io/videojam-paper.github.io/",
+   "ref_slide": 256
+  },
+  {
+   "key": "Google DeepMind, Genie 3, 2025",
+   "title": "Genie 3: A new frontier for world models",
+   "url": "https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/",
+   "ref_slide": 256
+  },
+  {
+   "key": "Kanazawa+, CVPR2018",
+   "title": "End-to-End Recovery of Human Shape and Pose",
+   "url": "https://arxiv.org/abs/1712.06584",
+   "ref_slide": 256
+  },
+  {
+   "key": "Zhu+, ECCV2020",
+   "title": "Reconstructing NBA Players",
+   "url": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2992_ECCV_2020_paper.php",
+   "ref_slide": 256
+  },
+  {
+   "key": "Mildenhall+, ECCV2020",
+   "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+   "url": "https://arxiv.org/abs/2003.08934",
+   "ref_slide": 256
+  },
+  {
+   "key": "Lewin+, MMSports2023",
+   "title": "Dynamic NeRFs for Soccer Scenes",
+   "url": "https://doi.org/10.1145/3606038.3616158",
+   "ref_slide": 256
+  },
+  {
+   "key": "Jiang+, TMM2024",
+   "title": "GS-SFS: Joint Gaussian Splatting and Shape-From-Silhouette for Multiple Human Reconstruction in Large-Scale Sports Scenes",
+   "url": "https://doi.org/10.1109/TMM.2024.3443637",
+   "ref_slide": 257
+  }
+ ],
+ "cites": [
+  {
+   "slide": 10,
+   "key": "Fujii+, SciRep2020"
+  },
+  {
+   "slide": 12,
+   "key": "Fujii, 2025"
+  },
+  {
+   "slide": 13,
+   "key": "Spearman, SSAC2018"
+  },
+  {
+   "slide": 14,
+   "key": "Nakahara+, IEEEAccess2023"
+  },
+  {
+   "slide": 15,
+   "key": "Fujii, 2025"
+  },
+  {
+   "slide": 16,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 19,
+   "key": "paper trends from Ding for this tutorial"
+  },
+  {
+   "slide": 20,
+   "key": "paper trends from Ding for this tutorial"
+  },
+  {
+   "slide": 24,
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 24,
+   "key": "Redmon+, CVPR2016"
+  },
+  {
+   "slide": 25,
+   "key": "Somers+, CVsports2024"
+  },
+  {
+   "slide": 25,
+   "key": "Cui+, ICCV2023"
+  },
+  {
+   "slide": 25,
+   "key": "Zhao+, 2020"
+  },
+  {
+   "slide": 26,
+   "key": "Video: Philippines v Palestine, FIBA Asia Championship 2015, from SportsMOT"
+  },
+  {
+   "slide": 26,
+   "key": "Zhang+, ECCV2022"
+  },
+  {
+   "slide": 27,
+   "key": "Video: Philippines v Palestine, FIBA Asia Championship 2015, from SportsMOT"
+  },
+  {
+   "slide": 27,
+   "key": "Huang+, RWS2024"
+  },
+  {
+   "slide": 28,
+   "key": "Video: Philippines v Palestine,FIBA Asia Championship 2015, from SportsMOT"
+  },
+  {
+   "slide": 28,
+   "key": "Huang+, RWS2024"
+  },
+  {
+   "slide": 29,
+   "key": "Video: Luzern v Basel, Swiss Super League 2019, from SoccerNet-GSR"
+  },
+  {
+   "slide": 29,
+   "key": "Koshkina & Elder, CVsports2024"
+  },
+  {
+   "slide": 30,
+   "key": "Video: Luzern v Basel,Swiss Super League 2019, from SoccerNet-GSR"
+  },
+  {
+   "slide": 30,
+   "key": "Koshkina & Elder, CVsports2024"
+  },
+  {
+   "slide": 32,
+   "key": "Photo: Harold Cunningham/FIFA, Arab Cup 2021"
+  },
+  {
+   "slide": 32,
+   "key": "Image: FIFA, Club World Cup 2021"
+  },
+  {
+   "slide": 33,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 33,
+   "key": "Xu+, NeurIPS2022"
+  },
+  {
+   "slide": 35,
+   "key": "Yeung+, CVsports2025"
+  },
+  {
+   "slide": 37,
+   "key": "Photo: Steffen Prößdorf, CC BY-SA 4.0"
+  },
+  {
+   "slide": 37,
+   "key": "Guinness World Records, 2023"
+  },
+  {
+   "slide": 37,
+   "key": "CNBC, 2023"
+  },
+  {
+   "slide": 37,
+   "key": "FIFA, 2022"
+  },
+  {
+   "slide": 38,
+   "key": "Video: Jung v Hong, Universiade 2017 tennis final, CTS, from the TrackNet dataset"
+  },
+  {
+   "slide": 39,
+   "key": "Video: Jung v Hong, Universiade 2017 tennis final, CTS, from the TrackNet dataset"
+  },
+  {
+   "slide": 40,
+   "key": "Video: Tai Tzu Ying v Marín, World Tour Finals, from TrackNetV2"
+  },
+  {
+   "slide": 40,
+   "key": "Huang+, AVSS2019"
+  },
+  {
+   "slide": 40,
+   "key": "Chang+, ICIP2026"
+  },
+  {
+   "slide": 41,
+   "key": "Video: Stuttgart 2017 tennis, from TrackNet"
+  },
+  {
+   "slide": 41,
+   "key": "Video: Australian Open badminton,from TrackNetV2"
+  },
+  {
+   "slide": 41,
+   "key": "Video: London 2012, from the Volleyball dataset"
+  },
+  {
+   "slide": 41,
+   "key": "Video: ISSIA-CNR soccer, fixed camera"
+  },
+  {
+   "slide": 41,
+   "key": "Tarashima+, BMVC2023"
+  },
+  {
+   "slide": 41,
+   "key": "Tarashima+, BMVC2023"
+  },
+  {
+   "slide": 43,
+   "key": "Photo: Richard Matthews, CC BY 2.0"
+  },
+  {
+   "slide": 43,
+   "key": "UEFA, 2025"
+  },
+  {
+   "slide": 43,
+   "key": "Canon, DIGISUPER 100"
+  },
+  {
+   "slide": 43,
+   "key": "SVG, 2022"
+  },
+  {
+   "slide": 44,
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 45,
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 46,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 47,
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 47,
+   "key": "Gutiérrez-Pérez & Agudo, CVsports2024"
+  },
+  {
+   "slide": 48,
+   "key": "Gutiérrez-Pérez & Agudo, CVsports2024"
+  },
+  {
+   "slide": 50,
+   "key": "Somers+, CVsports2024"
+  },
+  {
+   "slide": 51,
+   "key": "Video: Luzern v Basel, Swiss Super League 2019, from SoccerNet-GSR's own demo"
+  },
+  {
+   "slide": 51,
+   "key": "Somers+, CVsports2024"
+  },
+  {
+   "slide": 52,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 54,
+   "key": "Video: Barcelona v Paris SG, Champions League 2017, Canal+, from the SoccerNet dataset"
+  },
+  {
+   "slide": 55,
+   "key": "Video: Barcelona v Paris SG, Champions League 2017, Canal+, from the SoccerNet dataset"
+  },
+  {
+   "slide": 55,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 55,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 56,
+   "key": "Video: Barcelona v Paris SG, Champions League 2017, Canal+, from the SoccerNet dataset"
+  },
+  {
+   "slide": 56,
+   "key": "Giancola+, CVsports2018"
+  },
+  {
+   "slide": 56,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 57,
+   "key": "Video: Barcelona v Paris SG, Champions League 2017, Canal+, from the SoccerNet dataset"
+  },
+  {
+   "slide": 58,
+   "key": "Video: Barcelona v Paris SG, Champions League 2017, Canal+, from the SoccerNet dataset"
+  },
+  {
+   "slide": 58,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 58,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 59,
+   "key": "Video: Quan Hongchan, Paris 2024 Olympics, from the Olympics Aquatics YouTube channel"
+  },
+  {
+   "slide": 59,
+   "key": "Hong+, ECCV2022"
+  },
+  {
+   "slide": 59,
+   "key": "Xu+, CVPR2022"
+  },
+  {
+   "slide": 60,
+   "key": "Xu+, CVPR2022"
+  },
+  {
+   "slide": 61,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 61,
+   "key": "Carreira & Zisserman, CVPR2017"
+  },
+  {
+   "slide": 61,
+   "key": "Qwen3.5, 2026"
+  },
+  {
+   "slide": 62,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 63,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 63,
+   "key": "Chang, CVsports2026"
+  },
+  {
+   "slide": 64,
+   "key": "Chang, CVsports2026"
+  },
+  {
+   "slide": 65,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 65,
+   "key": "Hong+, ECCV2022"
+  },
+  {
+   "slide": 66,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 66,
+   "key": "Giancola+, CVsports2018"
+  },
+  {
+   "slide": 67,
+   "key": "Hong+, ECCV2022"
+  },
+  {
+   "slide": 67,
+   "key": "Ding+, CVsports2026"
+  },
+  {
+   "slide": 68,
+   "key": "Video: Brazil v Russia, London 2012 Olympics, from the Volleyball dataset"
+  },
+  {
+   "slide": 68,
+   "key": "Ibrahim+, CVPR2016"
+  },
+  {
+   "slide": 69,
+   "key": "Han+, CVPR2022"
+  },
+  {
+   "slide": 70,
+   "key": "Video: Brazil v Russia, London 2012 Olympics, from the Volleyball dataset"
+  },
+  {
+   "slide": 70,
+   "key": "Demirel & Ozkan, ICIP2024"
+  },
+  {
+   "slide": 71,
+   "key": "Demirel & Ozkan, ICIP2024"
+  },
+  {
+   "slide": 72,
+   "key": "Video: Barcelona v Malaga, LaLiga 2016, beIN Sports, from the SoccerNet dataset"
+  },
+  {
+   "slide": 73,
+   "key": "Video: Barcelona v Malaga, LaLiga 2016, beIN Sports, from the SoccerNet dataset"
+  },
+  {
+   "slide": 73,
+   "key": "Held+, CVsports2023"
+  },
+  {
+   "slide": 74,
+   "key": "Photo: SounderBruce, CC BY-SA 4.0"
+  },
+  {
+   "slide": 74,
+   "key": "IFAB, Laws of the Game 2026/27"
+  },
+  {
+   "slide": 74,
+   "key": "FIFA, 2022"
+  },
+  {
+   "slide": 75,
+   "key": "Held+, CVsports2023"
+  },
+  {
+   "slide": 76,
+   "key": "Video: Barcelona v Malaga, LaLiga 2016, beIN Sports, from the SoccerNet dataset"
+  },
+  {
+   "slide": 76,
+   "key": "Photo: Tadeáš Bednarz, CC BY-SA 4.0"
+  },
+  {
+   "slide": 76,
+   "key": "Held+, CVsports2023"
+  },
+  {
+   "slide": 76,
+   "key": "IFAB, Laws of the Game, Law 12"
+  },
+  {
+   "slide": 77,
+   "key": "Video: Barcelona v Paris SG, Champions League 2017, Canal+, from the SoccerNet dataset"
+  },
+  {
+   "slide": 77,
+   "key": "Ren+, NeurIPS2015"
+  },
+  {
+   "slide": 77,
+   "key": "Gutiérrez-Pérez & Agudo, CVsports2024"
+  },
+  {
+   "slide": 77,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 77,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 79,
+   "key": "Giancola+, CVsports2018"
+  },
+  {
+   "slide": 79,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 79,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 81,
+   "key": "Video: Liverpool v Chelsea, Premier League 2017, BT Sport, from the SoccerNet dataset"
+  },
+  {
+   "slide": 84,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 84,
+   "key": "Gautam+, ISM2024"
+  },
+  {
+   "slide": 85,
+   "key": "Video: Barcelona v Paris SG, Champions League 2014, beIN Sports, from the SoccerNet dataset"
+  },
+  {
+   "slide": 85,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 86,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 87,
+   "key": "Rao+, EMNLP2024"
+  },
+  {
+   "slide": 87,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 88,
+   "key": "Rao+, EMNLP2024"
+  },
+  {
+   "slide": 90,
+   "key": "Video: West Ham v Man City, Premier League 2016, Sky Sports, from the SoccerNet dataset"
+  },
+  {
+   "slide": 90,
+   "key": "Held+, CVsports2024"
+  },
+  {
+   "slide": 91,
+   "key": "Held+, CVsports2024"
+  },
+  {
+   "slide": 92,
+   "key": "Li+, IJCV2026"
+  },
+  {
+   "slide": 92,
+   "key": "Rao+, ACMMM2025"
+  },
+  {
+   "slide": 92,
+   "key": "Xia+, ICLR2026"
+  },
+  {
+   "slide": 93,
+   "key": "Rao+, ACMMM2025"
+  },
+  {
+   "slide": 94,
+   "key": "Rao+, ACMMM2025"
+  },
+  {
+   "slide": 96,
+   "key": "You+, ACMMM2025"
+  },
+  {
+   "slide": 97,
+   "key": "Ding+, CVsports2026"
+  },
+  {
+   "slide": 98,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 98,
+   "key": "Ding+, MMSports2026"
+  },
+  {
+   "slide": 100,
+   "key": "Photo: Supporterhéninois, CC0"
+  },
+  {
+   "slide": 100,
+   "key": "Trouvain, ICPhS2011"
+  },
+  {
+   "slide": 100,
+   "key": "Chen+, CVPR2025"
+  },
+  {
+   "slide": 100,
+   "key": "IBM, 2023"
+  },
+  {
+   "slide": 101,
+   "key": "Video: Warriors v Rockets, 2025 NBA playoffs, TNT, from LiveCC's own demo"
+  },
+  {
+   "slide": 101,
+   "key": "Chen+, CVPR2025"
+  },
+  {
+   "slide": 102,
+   "key": "Chen+, CVPR2025"
+  },
+  {
+   "slide": 103,
+   "key": "Video: Chelsea v Liverpool, Premier League 2016, Sky Sports, from the SoccerNet dataset"
+  },
+  {
+   "slide": 103,
+   "key": "SoccerNet, 2027"
+  },
+  {
+   "slide": 103,
+   "key": "MatchLive baseline, 2026"
+  },
+  {
+   "slide": 107,
+   "key": "Rao+, CVPR2025"
+  },
+  {
+   "slide": 107,
+   "key": "Yang+, CVPR2026"
+  },
+  {
+   "slide": 111,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 112,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 113,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 113,
+   "key": "Spearman+, SSAC2017"
+  },
+  {
+   "slide": 113,
+   "key": "Shaw, FoT2020"
+  },
+  {
+   "slide": 113,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 114,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 114,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 115,
+   "key": "Photo: Explicit, CC BY-SA 4.0"
+  },
+  {
+   "slide": 115,
+   "key": "Beato+, FrontPhysiol2018"
+  },
+  {
+   "slide": 115,
+   "key": "Linke+, PLOSONE2020"
+  },
+  {
+   "slide": 115,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 116,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 117,
+   "key": "Fujii+, SciRep2020"
+  },
+  {
+   "slide": 118,
+   "key": "Ding+, MMSports2025"
+  },
+  {
+   "slide": 119,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 120,
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 120,
+   "key": "Data: NBA SportVU tracking 2015-16, from LED"
+  },
+  {
+   "slide": 120,
+   "key": "Mao+, CVPR2023"
+  },
+  {
+   "slide": 121,
+   "key": "Capellera+, ICLR2026"
+  },
+  {
+   "slide": 122,
+   "key": "Shaw, FoT2020"
+  },
+  {
+   "slide": 122,
+   "key": "Fernández+, SSAC2019"
+  },
+  {
+   "slide": 122,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 123,
+   "key": "Spearman, SSAC2018"
+  },
+  {
+   "slide": 124,
+   "key": "Teranishi+, MLSA2022"
+  },
+  {
+   "slide": 125,
+   "key": "Spearman+, SSAC2017"
+  },
+  {
+   "slide": 125,
+   "key": "Shaw, FoT2020"
+  },
+  {
+   "slide": 125,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 126,
+   "key": "Spearman+, SSAC2017"
+  },
+  {
+   "slide": 126,
+   "key": "Shaw, FoT2020"
+  },
+  {
+   "slide": 126,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 127,
+   "key": "Wang+, NatCommun2024"
+  },
+  {
+   "slide": 128,
+   "key": "Xu+, 2026"
+  },
+  {
+   "slide": 129,
+   "key": "Qin+, 2026"
+  },
+  {
+   "slide": 130,
+   "key": "Wen+, CVPR2026"
+  },
+  {
+   "slide": 131,
+   "key": "Wang+, ECMLPKDD2024"
+  },
+  {
+   "slide": 132,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 132,
+   "key": "Spearman+, SSAC2017"
+  },
+  {
+   "slide": 132,
+   "key": "Shaw, FoT2020"
+  },
+  {
+   "slide": 132,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 135,
+   "key": "Chen&Little, CVSports2019"
+  },
+  {
+   "slide": 135,
+   "key": "Theiner&Ewerth, WACV2023"
+  },
+  {
+   "slide": 135,
+   "key": "Gutiérrez-Pérez&Agudo, CVSports2024"
+  },
+  {
+   "slide": 135,
+   "key": "Chen&Little, CVSports2019"
+  },
+  {
+   "slide": 135,
+   "key": "Ren+, NIPS2015"
+  },
+  {
+   "slide": 135,
+   "key": "Redmon+, CVPR2016"
+  },
+  {
+   "slide": 135,
+   "key": "Zhang+, ECCV2022"
+  },
+  {
+   "slide": 135,
+   "key": "Cui+, ICCV2023"
+  },
+  {
+   "slide": 135,
+   "key": "Wojke+, ICIP2017"
+  },
+  {
+   "slide": 135,
+   "key": "Cioppa+, CVSports2022"
+  },
+  {
+   "slide": 136,
+   "key": "Snavely+, IJCV, 2008"
+  },
+  {
+   "slide": 136,
+   "key": "Furukawa&Ponce, PAMI, 2010"
+  },
+  {
+   "slide": 136,
+   "key": "Mildenhall+, ECCV2020"
+  },
+  {
+   "slide": 136,
+   "key": "Kerbl+, TOG/SIGGRAPH2023"
+  },
+  {
+   "slide": 136,
+   "key": "Huang+, TOG/SIGGRAPH2025"
+  },
+  {
+   "slide": 136,
+   "key": "Ronneberger+, MICCAI2015"
+  },
+  {
+   "slide": 136,
+   "key": "Ravi+, ICLR2025"
+  },
+  {
+   "slide": 136,
+   "key": "Cao+, CVPR2017"
+  },
+  {
+   "slide": 136,
+   "key": "Xu+, NeruIPS2022"
+  },
+  {
+   "slide": 136,
+   "key": "Loper+, TOG, 2015"
+  },
+  {
+   "slide": 136,
+   "key": "Güler+, CVPR2018"
+  },
+  {
+   "slide": 136,
+   "key": "Matsui+, CVPR1998"
+  },
+  {
+   "slide": 137,
+   "key": "Feichtenhofer+, ICCV2019"
+  },
+  {
+   "slide": 137,
+   "key": "Bertasius+, ICML2021"
+  },
+  {
+   "slide": 137,
+   "key": "Arnab+, ICCV2021"
+  },
+  {
+   "slide": 137,
+   "key": "Tong+, NeurIPS2022"
+  },
+  {
+   "slide": 137,
+   "key": "Damen+, ECCV2018"
+  },
+  {
+   "slide": 137,
+   "key": "Damen+, IJCV2021"
+  },
+  {
+   "slide": 137,
+   "key": "Grauman+, CVPR2022"
+  },
+  {
+   "slide": 137,
+   "key": "Zhang+, CVPR2021"
+  },
+  {
+   "slide": 137,
+   "key": "Xarles+, CVSports2024"
+  },
+  {
+   "slide": 137,
+   "key": "Cioppa+, CVPR2020"
+  },
+  {
+   "slide": 137,
+   "key": "Gritsenko+, CVPR2024"
+  },
+  {
+   "slide": 137,
+   "key": "Vondrick+, CVPR2016"
+  },
+  {
+   "slide": 137,
+   "key": "Ke+, CVPR2019"
+  },
+  {
+   "slide": 137,
+   "key": "Gammule+, ICCV2019"
+  },
+  {
+   "slide": 137,
+   "key": "Shao+, CVPR2020"
+  },
+  {
+   "slide": 139,
+   "key": "Radford+, ICML2021"
+  },
+  {
+   "slide": 139,
+   "key": "Li+, ICML2022"
+  },
+  {
+   "slide": 139,
+   "key": "Liu+, NeurIPS2023"
+  },
+  {
+   "slide": 139,
+   "key": "Bai+, arXiv2023"
+  },
+  {
+   "slide": 139,
+   "key": "Chen+, CVPR2024"
+  },
+  {
+   "slide": 139,
+   "key": "Wang+, arXiv2022"
+  },
+  {
+   "slide": 140,
+   "key": "Li+, ICML2023"
+  },
+  {
+   "slide": 140,
+   "key": "Lin+, EMNLP2024"
+  },
+  {
+   "slide": 140,
+   "key": "Liu+, ECCV2024"
+  },
+  {
+   "slide": 140,
+   "key": "Lei+, NeurIPS2021"
+  },
+  {
+   "slide": 140,
+   "key": "Wasim+, CVPR2024"
+  },
+  {
+   "slide": 140,
+   "key": "Lee v Lanier, All England Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 140,
+   "key": "Ding+, MMSports2026"
+  },
+  {
+   "slide": 141,
+   "key": "Gao+, CVPR2025"
+  },
+  {
+   "slide": 141,
+   "key": "Tang+, CVPR2020"
+  },
+  {
+   "slide": 141,
+   "key": "Yang+, CVPR2026"
+  },
+  {
+   "slide": 141,
+   "key": "Rao+, CVPR2025"
+  },
+  {
+   "slide": 141,
+   "key": "Fan+, ECCV2024"
+  },
+  {
+   "slide": 141,
+   "key": "Chen+, ICCV2025"
+  },
+  {
+   "slide": 141,
+   "key": "Chen+, CVPR2026"
+  },
+  {
+   "slide": 141,
+   "key": "Chen+, ICCV2025"
+  },
+  {
+   "slide": 141,
+   "key": "Yang+, CVPR2026"
+  },
+  {
+   "slide": 143,
+   "key": "Tang+, CVPR2020"
+  },
+  {
+   "slide": 144,
+   "key": "Yang+, ECCV2024"
+  },
+  {
+   "slide": 144,
+   "key": "Wang+, CVPR2025"
+  },
+  {
+   "slide": 144,
+   "key": "Yang+, ECCV2024"
+  },
+  {
+   "slide": 145,
+   "key": "Kim+, CVPR2022"
+  },
+  {
+   "slide": 145,
+   "key": "Ai+, ECCV2026"
+  },
+  {
+   "slide": 145,
+   "key": "Ai+, ECCV2026"
+  },
+  {
+   "slide": 146,
+   "key": "Kung+, ICCV2025"
+  },
+  {
+   "slide": 146,
+   "key": "Kung+, ICCV2025"
+  },
+  {
+   "slide": 147,
+   "key": "Wojtulewicz+, WACV2026"
+  },
+  {
+   "slide": 147,
+   "key": "Yildiz+, ICPR2022"
+  },
+  {
+   "slide": 147,
+   "key": "Ali-bey+, CVPR2024"
+  },
+  {
+   "slide": 147,
+   "key": "Lu+, CVPR2024"
+  },
+  {
+   "slide": 147,
+   "key": "Wojtulewicz+, WACV2026"
+  },
+  {
+   "slide": 154,
+   "key": "paper trends from Ding for this tutorial"
+  },
+  {
+   "slide": 155,
+   "key": "Qin+, 2025"
+  },
+  {
+   "slide": 156,
+   "key": "Cioppa+, CVsports2022"
+  },
+  {
+   "slide": 156,
+   "key": "Cui+, ICCV2023"
+  },
+  {
+   "slide": 158,
+   "key": "HELIOS2025 vs YuShan2025"
+  },
+  {
+   "slide": 158,
+   "key": "Boosted HTWK vs TH-MOS"
+  },
+  {
+   "slide": 159,
+   "key": "Fujii+, SIGSPATIAL2022"
+  },
+  {
+   "slide": 159,
+   "key": "Fujii+, TNNLS2024"
+  },
+  {
+   "slide": 167,
+   "key": "FIFA, 2022"
+  },
+  {
+   "slide": 167,
+   "key": "BBC Sport / FIFA, 2026"
+  },
+  {
+   "slide": 168,
+   "key": "this tutorial: paper trends"
+  },
+  {
+   "slide": 169,
+   "key": "this tutorial: paper trends"
+  },
+  {
+   "slide": 170,
+   "key": "this tutorial: paper trends"
+  },
+  {
+   "slide": 172,
+   "key": "Video: Naraoka v Antonsen, Malaysia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 172,
+   "key": "Hong+, ECCV2022"
+  },
+  {
+   "slide": 173,
+   "key": "Video: Barcelona v Malaga, LaLiga 2016, beIN Sports, from the SoccerNet dataset"
+  },
+  {
+   "slide": 173,
+   "key": "Held+, CVsports2023"
+  },
+  {
+   "slide": 174,
+   "key": "Giancola+, CVsports2018"
+  },
+  {
+   "slide": 174,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 174,
+   "key": "Cioppa+, SciData2022"
+  },
+  {
+   "slide": 174,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 174,
+   "key": "Held+, CVsports2023"
+  },
+  {
+   "slide": 175,
+   "key": "Rao+, EMNLP2024"
+  },
+  {
+   "slide": 175,
+   "key": "Somers+, CVsports2024"
+  },
+  {
+   "slide": 175,
+   "key": "Rao+, ACMMM2025"
+  },
+  {
+   "slide": 175,
+   "key": "Yang+, CVPR2026"
+  },
+  {
+   "slide": 175,
+   "key": "SoccerNet, 2027"
+  },
+  {
+   "slide": 176,
+   "key": "SoccerNet, 2026"
+  },
+  {
+   "slide": 176,
+   "key": "Rao+, ACMMM2025"
+  },
+  {
+   "slide": 176,
+   "key": "Giancola+, 2026"
+  },
+  {
+   "slide": 177,
+   "key": "SoccerNet, 2027"
+  },
+  {
+   "slide": 177,
+   "key": "MatchLive baseline, 2026"
+  },
+  {
+   "slide": 177,
+   "key": "Giancola+, 2026"
+  },
+  {
+   "slide": 178,
+   "key": "Xia+, ICLR2026"
+  },
+  {
+   "slide": 179,
+   "key": "Video: Chou v Kunlavut, Indonesia Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 179,
+   "key": "Ding+, MMSports2026"
+  },
+  {
+   "slide": 180,
+   "key": "Chen+, CVPR2025"
+  },
+  {
+   "slide": 181,
+   "key": "Habel+, MMSports2022"
+  },
+  {
+   "slide": 181,
+   "key": "Held+, CVsports2024"
+  },
+  {
+   "slide": 181,
+   "key": "You+, ACMMM2025"
+  },
+  {
+   "slide": 181,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 182,
+   "key": "Ding+, CVsports2026"
+  },
+  {
+   "slide": 182,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 182,
+   "key": "Krishna+, ICCV2017"
+  },
+  {
+   "slide": 183,
+   "key": "Giancola+, CVsports2018"
+  },
+  {
+   "slide": 183,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 183,
+   "key": "Cioppa+, SciData2022"
+  },
+  {
+   "slide": 183,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 183,
+   "key": "Gautam+, ISM2024"
+  },
+  {
+   "slide": 184,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 184,
+   "key": "Cioppa+, SciData2022"
+  },
+  {
+   "slide": 184,
+   "key": "Mkhallati+, CVsports2023"
+  },
+  {
+   "slide": 184,
+   "key": "Gautam+, ISM2024"
+  },
+  {
+   "slide": 184,
+   "key": "Somers+, CVsports2024"
+  },
+  {
+   "slide": 184,
+   "key": "Ochin+, CVIU2026"
+  },
+  {
+   "slide": 185,
+   "key": "Deliège+, CVsports2021"
+  },
+  {
+   "slide": 185,
+   "key": "Somers+, CVsports2024"
+  },
+  {
+   "slide": 185,
+   "key": "Ochin+, CVIU2026"
+  },
+  {
+   "slide": 185,
+   "key": "Rao+, EMNLP2024"
+  },
+  {
+   "slide": 185,
+   "key": "SoccerNet, 2027"
+  },
+  {
+   "slide": 186,
+   "key": "Rao+, ACMMM2025"
+  },
+  {
+   "slide": 186,
+   "key": "Yang+, CVPR2026"
+  },
+  {
+   "slide": 186,
+   "key": "SoccerNet, 2026"
+  },
+  {
+   "slide": 187,
+   "key": "Rao+, CVPR2025"
+  },
+  {
+   "slide": 187,
+   "key": "Scott+, CVsports2024"
+  },
+  {
+   "slide": 187,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 187,
+   "key": "Cui+, ICCV2023"
+  },
+  {
+   "slide": 187,
+   "key": "Li+, IJCV2026"
+  },
+  {
+   "slide": 188,
+   "key": "Rao+, EMNLP2024"
+  },
+  {
+   "slide": 189,
+   "key": "Gautam+, ISM2024"
+  },
+  {
+   "slide": 189,
+   "key": "Video: Warriors v Rockets, 2025 NBA playoffs, TNT, from LiveCC's own demo"
+  },
+  {
+   "slide": 189,
+   "key": "Chen+, CVPR2025"
+  },
+  {
+   "slide": 190,
+   "key": "Li+, IJCV2026"
+  },
+  {
+   "slide": 190,
+   "key": "Xia+, ICLR2025"
+  },
+  {
+   "slide": 190,
+   "key": "Xia+, ICLR2026"
+  },
+  {
+   "slide": 191,
+   "key": "SoccerNet, 2026"
+  },
+  {
+   "slide": 191,
+   "key": "Rao+, ACMMM2025"
+  },
+  {
+   "slide": 191,
+   "key": "Giancola+, 2026"
+  },
+  {
+   "slide": 192,
+   "key": "SoccerNet, 2027"
+  },
+  {
+   "slide": 192,
+   "key": "MatchLive baseline, 2026"
+  },
+  {
+   "slide": 193,
+   "key": "MatchLive baseline, 2026"
+  },
+  {
+   "slide": 193,
+   "key": "SoccerNet, 2027"
+  },
+  {
+   "slide": 194,
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 194,
+   "key": "Data: NBA SportVU tracking 2015-16, from LED"
+  },
+  {
+   "slide": 194,
+   "key": "Mao+, CVPR2023"
+  },
+  {
+   "slide": 195,
+   "key": "Data: Metrica Sports sample game 2"
+  },
+  {
+   "slide": 195,
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 195,
+   "key": "Spearman, SSAC2018"
+  },
+  {
+   "slide": 195,
+   "key": "Teranishi+, MLSA2022"
+  },
+  {
+   "slide": 197,
+   "key": "Cao+, 2026"
+  },
+  {
+   "slide": 197,
+   "key": "Ding+, MMSports2026"
+  },
+  {
+   "slide": 198,
+   "key": "Ding+, ACCV2026 (Oral)"
+  },
+  {
+   "slide": 198,
+   "key": "Du+, 2026"
+  },
+  {
+   "slide": 199,
+   "key": "Felsen+, ECCV2018"
+  },
+  {
+   "slide": 199,
+   "key": "Yeh+, CVPR2019"
+  },
+  {
+   "slide": 199,
+   "key": "Yang+, ICCV2025"
+  },
+  {
+   "slide": 200,
+   "key": "Fujii+, SciRep2020"
+  },
+  {
+   "slide": 200,
+   "key": "Lucey+, CVPR2013"
+  },
+  {
+   "slide": 201,
+   "key": "Felsen+, ECCV2018"
+  },
+  {
+   "slide": 201,
+   "key": "Alcorn & Nguyen, 2021"
+  },
+  {
+   "slide": 202,
+   "key": "Alcorn & Nguyen, 2021"
+  },
+  {
+   "slide": 202,
+   "key": "Felsen+, ECCV2018"
+  },
+  {
+   "slide": 203,
+   "key": "Spearman, SSAC2018"
+  },
+  {
+   "slide": 203,
+   "key": "Fernández+, SSAC2019"
+  },
+  {
+   "slide": 203,
+   "key": "Decroos+, KDD2019"
+  },
+  {
+   "slide": 204,
+   "key": "Spearman, SSAC2018"
+  },
+  {
+   "slide": 204,
+   "key": "Teranishi+, MLSA2022"
+  },
+  {
+   "slide": 204,
+   "key": "Fernández+, SSAC2019"
+  },
+  {
+   "slide": 204,
+   "key": "Decroos+, KDD2019"
+  },
+  {
+   "slide": 205,
+   "key": "Teranishi+, MLSA2022"
+  },
+  {
+   "slide": 205,
+   "key": "Iwashita+, MLSA2025"
+  },
+  {
+   "slide": 206,
+   "key": "Qin+, 2026"
+  },
+  {
+   "slide": 206,
+   "key": "Yeung+, ComplexIntellSyst2025"
+  },
+  {
+   "slide": 208,
+   "key": "Shin+, CVPR2024"
+  },
+  {
+   "slide": 208,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 209,
+   "key": "Kerbl+, TOG2023"
+  },
+  {
+   "slide": 209,
+   "key": "Huang+, TOG2025"
+  },
+  {
+   "slide": 210,
+   "key": "Chandrasegaran+, NeurIPS2024"
+  },
+  {
+   "slide": 210,
+   "key": "Video: Lee v Lanier, All England Open 2025, BWF TV, from the BFMD dataset"
+  },
+  {
+   "slide": 210,
+   "key": "Ding+, MMSports2026"
+  },
+  {
+   "slide": 211,
+   "key": "Video: Argentina v Croatia, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 211,
+   "key": "Yang+, CVPR2026"
+  },
+  {
+   "slide": 212,
+   "key": "OpenAI, Sora 2, 2025"
+  },
+  {
+   "slide": 212,
+   "key": "Hu+, arXiv2025"
+  },
+  {
+   "slide": 212,
+   "key": "Somayazulu+, ECCV2026"
+  },
+  {
+   "slide": 212,
+   "key": "Menapace+, TOG2024"
+  },
+  {
+   "slide": 213,
+   "key": "Somayazulu+, ECCV2026"
+  },
+  {
+   "slide": 214,
+   "key": "Ashutosh+, CVPR2025"
+  },
+  {
+   "slide": 215,
+   "key": "Somayazulu+, ECCV2026"
+  },
+  {
+   "slide": 216,
+   "key": "Somayazulu+, ECCV2026"
+  },
+  {
+   "slide": 217,
+   "key": "Shin+, CVPR2024"
+  },
+  {
+   "slide": 217,
+   "key": "Somayazulu+, ECCV2026"
+  },
+  {
+   "slide": 217,
+   "key": "Hu+, arXiv2025"
+  },
+  {
+   "slide": 218,
+   "key": "Somayazulu+, ECCV2026"
+  },
+  {
+   "slide": 218,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 219,
+   "key": "Assran+, arXiv2025"
+  },
+  {
+   "slide": 219,
+   "key": "Assran+, arXiv2025"
+  },
+  {
+   "slide": 220,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 220,
+   "key": "Xu+, 2026"
+  },
+  {
+   "slide": 220,
+   "key": "Pan+, arXiv2026"
+  },
+  {
+   "slide": 221,
+   "key": "OpenAI, Sora 2, 2025"
+  },
+  {
+   "slide": 221,
+   "key": "Xiang+, NeurIPS2026"
+  },
+  {
+   "slide": 221,
+   "key": "Chefer+, ICML2025"
+  },
+  {
+   "slide": 221,
+   "key": "Video: France v Morocco, World Cup 2022, FIFA, from WorldPose"
+  },
+  {
+   "slide": 221,
+   "key": "Google DeepMind, Genie 3, 2025"
+  },
+  {
+   "slide": 224,
+   "key": "this tutorial: paper trends"
+  },
+  {
+   "slide": 225,
+   "key": "Chandrasegaran+, NeurIPS2024"
+  },
+  {
+   "slide": 226,
+   "key": "Kanazawa+, CVPR2018"
+  },
+  {
+   "slide": 226,
+   "key": "Zhu+, ECCV2020"
+  },
+  {
+   "slide": 226,
+   "key": "Jiang+, ECCV2024"
+  },
+  {
+   "slide": 227,
+   "key": "Kanazawa+, CVPR2018"
+  },
+  {
+   "slide": 227,
+   "key": "Zhu+, ECCV2020"
+  },
+  {
+   "slide": 227,
+   "key": "Mildenhall+, ECCV2020"
+  },
+  {
+   "slide": 227,
+   "key": "Lewin+, MMSports2023"
+  },
+  {
+   "slide": 227,
+   "key": "Kerbl+, TOG2023"
+  },
+  {
+   "slide": 227,
+   "key": "Jiang+, TMM2024"
+  },
+  {
+   "slide": 227,
+   "key": "this tutorial: paper trends"
+  }
+ ]
+}

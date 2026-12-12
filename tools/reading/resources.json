@@ -1,0 +1,1532 @@
+{
+ "_note": "Resource sheet. Links checked on 12 Dec 2026 (HTTP status, or the GitHub API for repositories).",
+ "sections": [
+  {
+   "id": "datasets",
+   "title": "Datasets and benchmarks",
+   "intro": "Grouped by the stage of the tutorial they serve. Sport, then what the data contains, as described by its authors.",
+   "groups": [
+    {
+     "title": "Perception: who is where",
+     "items": [
+      {
+       "name": "WorldPose",
+       "sport": "Soccer",
+       "desc": "Global 3D poses of FIFA World Cup 2022 players in broadcast footage, with the broadcast cameras.",
+       "links": [
+        [
+         "Project",
+         "https://eth-ait.github.io/WorldPoseDataset/"
+        ]
+       ]
+      },
+      {
+       "name": "SportsMOT",
+       "sport": "Basketball · volleyball · soccer",
+       "desc": "240 broadcast sequences for tracking every player on the court: 150K+ frames, 1.6M+ boxes.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2304.05170"
+        ],
+        [
+         "Project",
+         "https://deeperaction.github.io/datasets/sportsmot.html"
+        ],
+        [
+         "Data",
+         "https://github.com/MCG-NJU/SportsMOT"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerNet-Tracking",
+       "sport": "Soccer",
+       "desc": "200 thirty-second clips and one full half for long-term multi-object tracking.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2204.06918"
+        ],
+        [
+         "Code",
+         "https://github.com/SoccerNet/sn-tracking"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerNet Game State Reconstruction",
+       "sport": "Soccer",
+       "desc": "Track and identify every athlete on a minimap from one broadcast camera; introduces the GS-HOTA metric.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2404.11335"
+        ],
+        [
+         "Code",
+         "https://github.com/SoccerNet/sn-gamestate"
+        ]
+       ]
+      },
+      {
+       "name": "TeamTrack",
+       "sport": "Team sports",
+       "desc": "Multi-object tracking in full-pitch videos of team sports.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2404.13868"
+        ],
+        [
+         "Project",
+         "https://atomscott.github.io/TeamTrack/"
+        ],
+        [
+         "Code",
+         "https://github.com/AtomScott/TeamTrack"
+        ]
+       ]
+      },
+      {
+       "name": "McGill Hockey Player Tracking",
+       "sport": "Ice hockey",
+       "desc": "NHL broadcast clips with player boxes and jersey numbers, in MOT format.",
+       "links": [
+        [
+         "Data",
+         "https://github.com/grant81/hockeyTrackingDataset"
+        ]
+       ]
+      },
+      {
+       "name": "Jersey number recognition",
+       "sport": "Ice hockey",
+       "desc": "A public hockey jersey-number dataset, and a pipeline that turns per-frame reads into tracklet labels.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2405.13896"
+        ],
+        [
+         "Code",
+         "https://github.com/mkoshkina/jersey-number-pipeline"
+        ]
+       ]
+      },
+      {
+       "name": "AthletePose3D",
+       "sport": "Athletics and other sports",
+       "desc": "3D poses of fast, high-acceleration athletic movements, with kinematic validation.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2503.07499"
+        ],
+        [
+         "Data",
+         "https://github.com/calvinyeungck/AthletePose3D"
+        ]
+       ]
+      },
+      {
+       "name": "FS-Jump3D",
+       "sport": "Figure skating",
+       "desc": "Jumps recorded with markerless motion capture, for 3D-pose temporal action segmentation.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2408.16638"
+        ],
+        [
+         "Data",
+         "https://github.com/ryota-skating/FS-Jump3D"
+        ]
+       ]
+      },
+      {
+       "name": "TrackNet and TrackNetV2 data",
+       "sport": "Tennis · badminton",
+       "desc": "Frame-by-frame ball and shuttlecock positions in broadcast video.",
+       "links": [
+        [
+         "TrackNet paper",
+         "https://arxiv.org/abs/1907.03698"
+        ],
+        [
+         "TrackNetV2",
+         "https://hackmd.io/Nf8Rh1NrSrqNUzmO0sQKZw"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerSynth-Detection",
+       "sport": "Soccer",
+       "desc": "Synthetic images for player detection; helps under motion blur and as pre-training.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2501.09281"
+        ],
+        [
+         "Data",
+         "https://github.com/open-starlab/SoccerSynth-Detection"
+        ]
+       ]
+      },
+      {
+       "name": "ISSIA-CNR Soccer",
+       "sport": "Soccer",
+       "desc": "A professional match filmed by six fixed full-HD stadium cameras.",
+       "links": [
+        [
+         "Data",
+         "https://pspagnolo.jimdofree.com/download/"
+        ]
+       ]
+      },
+      {
+       "name": "Echoes of the Coliseum",
+       "sport": "Basketball",
+       "desc": "Multi-view basketball capture, towards 3D live streaming of sports events.",
+       "links": [
+        [
+         "Project",
+         "https://humansensinglab.github.io/basket-multiview"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Events: what happens",
+     "items": [
+      {
+       "name": "SoccerNet",
+       "sport": "Soccer",
+       "desc": "500 complete broadcast games (764 hours) for action spotting; SoccerNet-v2 adds about 300k annotations. Yearly challenges.",
+       "links": [
+        [
+         "Website",
+         "https://www.soccer-net.org/"
+        ],
+        [
+         "Paper (2018)",
+         "https://arxiv.org/abs/1804.04527"
+        ],
+        [
+         "Paper (v2)",
+         "https://arxiv.org/abs/2011.13367"
+        ],
+        [
+         "Dev kit",
+         "https://github.com/SilvioGiancola/SoccerNetv2-DevKit"
+        ]
+       ]
+      },
+      {
+       "name": "FineDiving",
+       "sport": "Diving",
+       "desc": "Dives with step-by-step procedure annotations, for action quality assessment.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2204.03646"
+        ],
+        [
+         "Data",
+         "https://github.com/xujinglin/FineDiving"
+        ]
+       ]
+      },
+      {
+       "name": "FineGym",
+       "sport": "Gymnastics",
+       "desc": "Hierarchical, fine-grained labels of gymnastics actions.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2004.06704"
+        ],
+        [
+         "Project",
+         "https://sdolivia.github.io/FineGym/"
+        ]
+       ]
+      },
+      {
+       "name": "MultiSports",
+       "sport": "Aerobics · basketball · soccer · volleyball",
+       "desc": "3,200 clips with 37,701 spatio-temporally localized action instances.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2105.07404"
+        ],
+        [
+         "Data",
+         "https://github.com/MCG-NJU/MultiSports"
+        ]
+       ]
+      },
+      {
+       "name": "Volleyball",
+       "sport": "Volleyball",
+       "desc": "Group activity and individual action labels on volleyball broadcast clips.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/1511.06040"
+        ],
+        [
+         "Data",
+         "https://github.com/mostafa-saad/deep-activity-rec"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerNet-MVFoul (VARS)",
+       "sport": "Soccer",
+       "desc": "Multi-view clips of fouls annotated by a professional referee.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2304.04617"
+        ],
+        [
+         "Code",
+         "https://github.com/SoccerNet/sn-mvfoul"
+        ]
+       ]
+      },
+      {
+       "name": "BFMD",
+       "sport": "Badminton",
+       "desc": "Full badminton matches with dense shot-level captions.",
+       "links": [
+        [
+         "Project",
+         "https://ning-d.github.io/BFMD-Dataset/"
+        ]
+       ]
+      },
+      {
+       "name": "MCFS",
+       "sport": "Figure skating",
+       "desc": "Motion-centered figure skating videos for fine-grained temporal segmentation.",
+       "links": [
+        [
+         "Paper",
+         "https://ojs.aaai.org/index.php/AAAI/article/view/16314"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Language: commentary and questions",
+     "items": [
+      {
+       "name": "SoccerNet-Caption",
+       "sport": "Soccer",
+       "desc": "About 37k timestamped commentaries over 715.9 hours of broadcasts, for dense video captioning.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2304.04565"
+        ],
+        [
+         "Code",
+         "https://github.com/SoccerNet/sn-caption"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerNet-Echoes",
+       "sport": "Soccer",
+       "desc": "ASR transcripts (Whisper) of the broadcast audio commentary of SoccerNet games.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2405.07354"
+        ],
+        [
+         "Data",
+         "https://github.com/SoccerNet/sn-echoes"
+        ]
+       ]
+      },
+      {
+       "name": "MatchTime",
+       "sport": "Soccer",
+       "desc": "Commentary realigned to the video: 49 hand-timestamped test matches and an automatically aligned training set.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2406.18530"
+        ],
+        [
+         "Project",
+         "https://haoningwu3639.github.io/MatchTime/"
+        ],
+        [
+         "Code",
+         "https://github.com/jyrao/MatchTime"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerNet-XFoul (X-VARS)",
+       "sport": "Soccer",
+       "desc": "22k+ video-question-answer triplets about fouls, annotated by 70+ experienced referees.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2404.06332"
+        ],
+        [
+         "Code",
+         "https://github.com/heldJan/X-VARS"
+        ]
+       ]
+      },
+      {
+       "name": "Sports-QA",
+       "sport": "Multiple sports",
+       "desc": "Video question answering that needs professional action understanding.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2401.01505"
+        ],
+        [
+         "Code",
+         "https://github.com/HopLee6/Sports-QA"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerBench and SoccerWiki",
+       "sport": "Soccer",
+       "desc": "About 10K multimodal multiple-choice questions over 13 tasks, plus a soccer knowledge base.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2505.03735"
+        ],
+        [
+         "Project",
+         "https://jyrao.github.io/SoccerAgent/"
+        ],
+        [
+         "Code",
+         "https://github.com/jyrao/SoccerAgent"
+        ]
+       ]
+      },
+      {
+       "name": "SPORTU",
+       "sport": "Multiple sports",
+       "desc": "Rule, strategy and video questions for multi-level sports reasoning by multimodal LLMs.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2410.08474"
+        ],
+        [
+         "Code",
+         "https://github.com/chili-lab/SPORTU"
+        ]
+       ]
+      },
+      {
+       "name": "SportR",
+       "sport": "Multiple sports",
+       "desc": "Multi-sport reasoning benchmark with reasoning chains and visual grounding.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2511.06499"
+        ],
+        [
+         "Data (Hugging Face, gated)",
+         "https://huggingface.co/datasets/haotianxia/SportR"
+        ]
+       ]
+      },
+      {
+       "name": "BadmintonQA",
+       "sport": "Badminton",
+       "desc": "Long-video question answering over full badminton matches.",
+       "links": [
+        [
+         "Paper",
+         "https://doi.org/10.1145/3841455.3841526"
+        ]
+       ]
+      },
+      {
+       "name": "LiveSports-3K",
+       "sport": "Multiple sports",
+       "desc": "Benchmark for live video commentary, released with LiveCC.",
+       "links": [
+        [
+         "Data (Hugging Face)",
+         "https://huggingface.co/datasets/stdKonjac/LiveSports-3K"
+        ],
+        [
+         "LiveCC paper",
+         "https://arxiv.org/abs/2504.16030"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerReplay-1988",
+       "sport": "Soccer",
+       "desc": "1,988 complete matches with automatically produced annotations; trains the MatchVision encoder.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2412.01820"
+        ],
+        [
+         "Project",
+         "https://jyrao.github.io/UniSoccer/"
+        ],
+        [
+         "Code",
+         "https://github.com/jyrao/UniSoccer"
+        ]
+       ]
+      },
+      {
+       "name": "FOOTPASS",
+       "sport": "Soccer",
+       "desc": "Multi-modal, multi-agent tactical context for play-by-play action spotting.",
+       "links": [
+        [
+         "Paper",
+         "https://doi.org/10.1016/j.cviu.2026.104790"
+        ]
+       ]
+      },
+      {
+       "name": "SportsTime",
+       "sport": "Multiple sports",
+       "desc": "14K+ open-ended questions with 50K+ step-wise temporal evidence annotations on long sports videos.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2604.22226"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Tactics: tracking and event data",
+     "items": [
+      {
+       "name": "Metrica Sports sample data",
+       "sport": "Soccer",
+       "desc": "Open tracking and event data of sample games (anonymized).",
+       "links": [
+        [
+         "Data",
+         "https://github.com/metrica-sports/sample-data"
+        ]
+       ]
+      },
+      {
+       "name": "NBA SportVU 2015-16 (via LED)",
+       "sport": "Basketball",
+       "desc": "Player tracking data as distributed with the LED trajectory-prediction code.",
+       "links": [
+        [
+         "Data and code",
+         "https://github.com/MediaBrain-SJTU/LED"
+        ]
+       ]
+      },
+      {
+       "name": "ShuttleSet",
+       "sport": "Badminton",
+       "desc": "Stroke-level records of professional singles matches, for tactical analysis.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2306.04948"
+        ],
+        [
+         "Data",
+         "https://github.com/wywyWang/CoachAI-Projects"
+        ]
+       ]
+      },
+      {
+       "name": "Shot2Tactic-Caption",
+       "sport": "Badminton",
+       "desc": "5,494 shot captions and 544 tactic captions of badminton video.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2510.14617"
+        ]
+       ]
+      },
+      {
+       "name": "TacSIm",
+       "sport": "Soccer",
+       "desc": "Tactical style imitation: reproduce all 11 players of a Premier League team from broadcast footage.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2603.25199"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Long videos beyond sports",
+     "items": [
+      {
+       "name": "HourVideo",
+       "sport": "Egocentric",
+       "desc": "500 Ego4D videos of 20 to 120 minutes, with 12,976 five-way multiple-choice questions.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2411.04998"
+        ],
+        [
+         "Project",
+         "https://hourvideo.stanford.edu/"
+        ]
+       ]
+      },
+      {
+       "name": "SVI-Bench",
+       "sport": "Team sports",
+       "desc": "Strategic video intelligence, with team sports as a microworld of explicit rules and outcomes.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2605.31529"
+        ],
+        [
+         "Project",
+         "https://svi-bench.github.io/"
+        ],
+        [
+         "Code",
+         "https://github.com/Texaser/SVI-Bench"
+        ]
+       ]
+      },
+      {
+       "name": "Ego4D",
+       "sport": "Egocentric",
+       "desc": "3,000+ hours of egocentric daily-life video.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2110.07058"
+        ],
+        [
+         "Website",
+         "https://ego4d-data.org/"
+        ]
+       ]
+      },
+      {
+       "name": "EPIC-KITCHENS",
+       "sport": "Egocentric",
+       "desc": "Egocentric video of kitchen activities, and the larger EPIC-KITCHENS-100.",
+       "links": [
+        [
+         "Paper (2018)",
+         "https://arxiv.org/abs/1804.02748"
+        ],
+        [
+         "Paper (100)",
+         "https://arxiv.org/abs/2006.13256"
+        ],
+        [
+         "Website",
+         "https://epic-kitchens.github.io/"
+        ]
+       ]
+      },
+      {
+       "name": "Kinetics",
+       "sport": "General",
+       "desc": "Up to 650k YouTube clips over 400, 600 or 700 human action classes.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/1705.06950"
+        ],
+        [
+         "Download",
+         "https://github.com/cvdfoundation/kinetics-dataset"
+        ]
+       ]
+      },
+      {
+       "name": "QVHighlights",
+       "sport": "General",
+       "desc": "Moment retrieval and highlight detection from natural-language queries.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2107.09609"
+        ],
+        [
+         "Data and code",
+         "https://github.com/jayleicn/moment_detr"
+        ]
+       ]
+      },
+      {
+       "name": "ActivityNet Captions",
+       "sport": "General",
+       "desc": "Dense captioning of events in untrimmed videos.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/1705.00754"
+        ],
+        [
+         "Project",
+         "https://cs.stanford.edu/people/ranjaykrishna/densevid/"
+        ]
+       ]
+      },
+      {
+       "name": "HumanScore",
+       "sport": "Generated video",
+       "desc": "Benchmarks how realistic human motion is in generated videos.",
+       "links": [
+        [
+         "Project",
+         "https://cs.stanford.edu/~xtiange/projects/humanscore/"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "title": "Code and tools",
+   "intro": "Sports-specific methods with public code. Datasets above list their own code next to the data.",
+   "groups": [
+    {
+     "title": "Perception",
+     "items": [
+      {
+       "name": "TrackLab",
+       "sport": "Any sport",
+       "desc": "Modular end-to-end framework for multi-object tracking and game state reconstruction; the SoccerNet GSR baseline runs on it.",
+       "links": [
+        [
+         "Code",
+         "https://github.com/TrackingLaboratory/tracklab"
+        ],
+        [
+         "GSR baseline",
+         "https://github.com/SoccerNet/sn-gamestate"
+        ]
+       ]
+      },
+      {
+       "name": "Deep-EIoU",
+       "sport": "Team sports",
+       "desc": "Online tracking without a Kalman filter: iterative scale-up expansion IoU plus deep features.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2306.13074"
+        ],
+        [
+         "Code",
+         "https://github.com/hsiangwei0903/Deep-EIoU"
+        ]
+       ]
+      },
+      {
+       "name": "GTA",
+       "sport": "Team sports",
+       "desc": "Global tracklet association: splits mixed tracklets and joins those of the same player.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2411.08216"
+        ],
+        [
+         "Code",
+         "https://github.com/sjc042/gta-link"
+        ]
+       ]
+      },
+      {
+       "name": "WASB",
+       "sport": "Multiple sports",
+       "desc": "Strong baseline for ball detection and tracking across sports.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2311.05237"
+        ],
+        [
+         "Code",
+         "https://github.com/nttcom/WASB-SBDT"
+        ]
+       ]
+      },
+      {
+       "name": "TrackNetV5",
+       "sport": "Badminton",
+       "desc": "Shuttlecock tracking with motion prompts and spatio-temporal attentive fusion.",
+       "links": [
+        [
+         "Code",
+         "https://github.com/gino6178/TrackNetV5"
+        ]
+       ]
+      },
+      {
+       "name": "No Bells, Just Whistles",
+       "sport": "Soccer",
+       "desc": "Sports field registration from the geometric properties of the pitch.",
+       "links": [
+        [
+         "Paper",
+         "https://openaccess.thecvf.com/content/CVPR2024W/CVsports/html/Gutierrez-Perez_No_Bells_Just_Whistles_Sports_Field_Registration_by_Leveraging_Geometric_CVPRW_2024_paper.html"
+        ],
+        [
+         "Code",
+         "https://github.com/mguti97/No-Bells-Just-Whistles"
+        ]
+       ]
+      },
+      {
+       "name": "TVCalib",
+       "sport": "Soccer",
+       "desc": "Camera calibration for sports field registration.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2207.11709"
+        ],
+        [
+         "Project",
+         "https://mm4spa.github.io/tvcalib/"
+        ],
+        [
+         "Code",
+         "https://github.com/MM4SPA/tvcalib"
+        ]
+       ]
+      },
+      {
+       "name": "SCCvSD",
+       "sport": "Soccer",
+       "desc": "Sports camera calibration learned from synthetic data.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/1810.10658"
+        ],
+        [
+         "Code",
+         "https://github.com/lood339/SCCvSD"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Events",
+     "items": [
+      {
+       "name": "E2E-Spot",
+       "sport": "Tennis · figure skating · diving · gymnastics",
+       "desc": "Compact end-to-end model for temporally precise event spotting, with new annotations for fine-grained sports datasets.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2207.10213"
+        ],
+        [
+         "Project",
+         "https://jhong93.github.io/projects/spot.html"
+        ],
+        [
+         "Code",
+         "https://github.com/jhong93/spot"
+        ]
+       ]
+      },
+      {
+       "name": "T-DEED",
+       "sport": "Multiple sports",
+       "desc": "Encoder-decoder for precise event spotting in sports videos.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2404.05392"
+        ],
+        [
+         "Code",
+         "https://github.com/arturxe2/T-DEED"
+        ]
+       ]
+      },
+      {
+       "name": "CALF",
+       "sport": "Soccer",
+       "desc": "Context-aware loss function for action spotting in soccer videos.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/1912.01326"
+        ],
+        [
+         "Code",
+         "https://github.com/cioppaanthony/context-aware-loss"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Language",
+     "items": [
+      {
+       "name": "SoccerMaster",
+       "sport": "Soccer",
+       "desc": "Soccer vision foundation model pretrained on many tasks at once.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2512.11016"
+        ],
+        [
+         "Project",
+         "https://haolinyang-hlyang.github.io/SoccerMaster"
+        ],
+        [
+         "Code",
+         "https://github.com/haolinyang-hlyang/SoccerMaster"
+        ]
+       ]
+      },
+      {
+       "name": "LiveCC",
+       "sport": "Multiple sports",
+       "desc": "Video LLM trained on streaming speech transcripts, for real-time commentary.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2504.16030"
+        ],
+        [
+         "Project",
+         "https://showlab.github.io/livecc"
+        ],
+        [
+         "Code",
+         "https://github.com/showlab/livecc"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Tactics",
+     "items": [
+      {
+       "name": "LaurieOnTracking",
+       "sport": "Soccer",
+       "desc": "Friends of Tracking tutorials: pitch control and expected possession value on Metrica tracking data.",
+       "links": [
+        [
+         "Code",
+         "https://github.com/Friends-of-Tracking-Data-FoTD/LaurieOnTracking"
+        ]
+       ]
+      },
+      {
+       "name": "socceraction",
+       "sport": "Soccer",
+       "desc": "Converts event data to SPADL and values actions with VAEP or xT.",
+       "links": [
+        [
+         "VAEP paper",
+         "https://arxiv.org/abs/1802.07127"
+        ],
+        [
+         "Code",
+         "https://github.com/ML-KULeuven/socceraction"
+        ]
+       ]
+      },
+      {
+       "name": "OpenSTARLab",
+       "sport": "Soccer and other sports",
+       "desc": "Open-source framework for spatio-temporal agent data analysis in sports.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2502.02785"
+        ],
+        [
+         "Code",
+         "https://github.com/open-starlab"
+        ],
+        [
+         "Docs",
+         "https://openstarlab.readthedocs.io/en/latest/"
+        ]
+       ]
+      },
+      {
+       "name": "LED",
+       "sport": "Basketball",
+       "desc": "Leapfrog diffusion model for fast, diverse trajectory prediction.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2303.10895"
+        ],
+        [
+         "Code",
+         "https://github.com/MediaBrain-SJTU/LED"
+        ]
+       ]
+      },
+      {
+       "name": "JointDiff",
+       "sport": "Team sports",
+       "desc": "Diffusion model that generates multi-agent trajectories together with possession events.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2509.22522"
+        ],
+        [
+         "Project",
+         "https://guillem-cf.github.io/JointDiff/"
+        ]
+       ]
+      },
+      {
+       "name": "baller2vec",
+       "sport": "Basketball",
+       "desc": "Multi-entity Transformer for multi-agent spatiotemporal modeling.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2102.03291"
+        ],
+        [
+         "Code",
+         "https://github.com/airalcorn2/baller2vec"
+        ]
+       ]
+      },
+      {
+       "name": "TacticGen",
+       "sport": "Soccer",
+       "desc": "Generative model of football tactics, trained on 3.3M events and 100M tracking frames.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2604.18210"
+        ],
+        [
+         "Project",
+         "https://shengxu.net/TacticGen/"
+        ]
+       ]
+      },
+      {
+       "name": "VTCS",
+       "sport": "Ultimate",
+       "desc": "Evaluates when players start to move, with temporal counterfactuals on drone footage.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2508.17611"
+        ],
+        [
+         "Code",
+         "https://github.com/shunsuke-iwashita/VTCS"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "challenges",
+   "title": "Challenges and simulators",
+   "intro": "Benchmarks with leaderboards, and environments where agents play.",
+   "groups": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "SoccerNet Challenges 2026",
+       "sport": "Soccer",
+       "desc": "This year's challenges, including visual question answering (SN-VQA-2026, CC BY-SA 4.0).",
+       "links": [
+        [
+         "Challenges",
+         "https://www.soccer-net.org/challenges/2026"
+        ],
+        [
+         "SN-VQA-2026 data",
+         "https://huggingface.co/datasets/SoccerNet/SN-VQA-2026"
+        ],
+        [
+         "Results paper",
+         "https://arxiv.org/abs/2607.07320"
+        ]
+       ]
+      },
+      {
+       "name": "SoccerNet Challenges 2027",
+       "sport": "Soccer",
+       "desc": "Next year's challenges, including Streaming VQA: questions arrive while the match plays.",
+       "links": [
+        [
+         "Challenges",
+         "https://www.soccer-net.org/challenges/2027"
+        ],
+        [
+         "Streaming VQA baseline",
+         "https://github.com/Becomebright/MatchLive-baseline"
+        ]
+       ]
+      },
+      {
+       "name": "Google Research Football",
+       "sport": "Soccer",
+       "desc": "Physics-based 3D football simulator for reinforcement learning (repository now archived).",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/1907.11180"
+        ],
+        [
+         "Code",
+         "https://github.com/google-research/football"
+        ]
+       ]
+      },
+      {
+       "name": "R2D-RL",
+       "sport": "Soccer (RoboCup 2D)",
+       "desc": "Connects the RoboCup 2D soccer simulator to a Python multi-agent RL interface; includes an 11-vs-11 benchmark.",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2606.18786"
+        ],
+        [
+         "Code",
+         "https://github.com/open-starlab/R2DRL"
+        ]
+       ]
+      },
+      {
+       "name": "RoboCup Soccer Simulation 2D",
+       "sport": "Soccer",
+       "desc": "Results and awards of the 2D simulation league.",
+       "links": [
+        [
+         "Website",
+         "https://ssim.robocup.org/soccer-simulation-2d/2d-awards/"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "title": "General models used in the tutorial",
+   "intro": "Not built for sports, but used or discussed throughout the tutorial.",
+   "groups": [
+    {
+     "title": "",
+     "compact": true,
+     "items": [
+      {
+       "name": "Qwen3.5-9B",
+       "sport": "Vision-language model",
+       "desc": "",
+       "links": [
+        [
+         "Model",
+         "https://huggingface.co/Qwen/Qwen3.5-9B"
+        ]
+       ]
+      },
+      {
+       "name": "InternVL",
+       "sport": "Vision-language model",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2312.14238"
+        ],
+        [
+         "Code",
+         "https://github.com/OpenGVLab/InternVL"
+        ]
+       ]
+      },
+      {
+       "name": "Qwen-VL",
+       "sport": "Vision-language model",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2308.12966"
+        ],
+        [
+         "Code",
+         "https://github.com/QwenLM/Qwen-VL"
+        ]
+       ]
+      },
+      {
+       "name": "Video-LLaVA",
+       "sport": "Video-language model",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2311.10122"
+        ],
+        [
+         "Code",
+         "https://github.com/PKU-YuanGroup/Video-LLaVA"
+        ]
+       ]
+      },
+      {
+       "name": "CLIP",
+       "sport": "Image-text embedding",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2103.00020"
+        ],
+        [
+         "Code",
+         "https://github.com/openai/CLIP"
+        ]
+       ]
+      },
+      {
+       "name": "Grounding DINO",
+       "sport": "Open-set detection from text",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2303.05499"
+        ],
+        [
+         "Code",
+         "https://github.com/IDEA-Research/GroundingDINO"
+        ]
+       ]
+      },
+      {
+       "name": "SAM 2",
+       "sport": "Segmentation in images and video",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2408.00714"
+        ],
+        [
+         "Code",
+         "https://github.com/facebookresearch/sam2"
+        ]
+       ]
+      },
+      {
+       "name": "ByteTrack",
+       "sport": "Multi-object tracking",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2110.06864"
+        ],
+        [
+         "Code",
+         "https://github.com/FoundationVision/ByteTrack"
+        ]
+       ]
+      },
+      {
+       "name": "DeepSORT",
+       "sport": "Multi-object tracking",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/1703.07402"
+        ],
+        [
+         "Code",
+         "https://github.com/nwojke/deep_sort"
+        ]
+       ]
+      },
+      {
+       "name": "MOTIP",
+       "sport": "Tracking as ID prediction",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2403.16848"
+        ],
+        [
+         "Code",
+         "https://github.com/MCG-NJU/MOTIP"
+        ]
+       ]
+      },
+      {
+       "name": "MMPose",
+       "sport": "Pose estimation toolbox",
+       "desc": "",
+       "links": [
+        [
+         "Code",
+         "https://github.com/open-mmlab/mmpose"
+        ]
+       ]
+      },
+      {
+       "name": "ViTPose",
+       "sport": "Pose estimation",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2204.12484"
+        ],
+        [
+         "Code",
+         "https://github.com/ViTAE-Transformer/ViTPose"
+        ]
+       ]
+      },
+      {
+       "name": "WHAM",
+       "sport": "3D human motion from moving cameras",
+       "desc": "",
+       "links": [
+        [
+         "Project",
+         "https://wham.is.tue.mpg.de/"
+        ],
+        [
+         "Code",
+         "https://github.com/yohanshin/WHAM"
+        ]
+       ]
+      },
+      {
+       "name": "HMR",
+       "sport": "3D human mesh recovery",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/1712.06584"
+        ],
+        [
+         "Project",
+         "https://akanazawa.github.io/hmr/"
+        ]
+       ]
+      },
+      {
+       "name": "NeRF",
+       "sport": "Neural radiance fields",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2003.08934"
+        ],
+        [
+         "Project",
+         "https://www.matthewtancik.com/nerf"
+        ]
+       ]
+      },
+      {
+       "name": "3D Gaussian Splatting",
+       "sport": "Real-time radiance fields",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://doi.org/10.1145/3592433"
+        ],
+        [
+         "Code",
+         "https://github.com/graphdeco-inria/gaussian-splatting"
+        ]
+       ]
+      },
+      {
+       "name": "PySlowFast",
+       "sport": "Video recognition codebase",
+       "desc": "",
+       "links": [
+        [
+         "SlowFast paper",
+         "https://arxiv.org/abs/1812.03982"
+        ],
+        [
+         "Code",
+         "https://github.com/facebookresearch/SlowFast"
+        ]
+       ]
+      },
+      {
+       "name": "VideoMAE",
+       "sport": "Self-supervised video pretraining",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2203.12602"
+        ],
+        [
+         "Code",
+         "https://github.com/MCG-NJU/VideoMAE"
+        ]
+       ]
+      },
+      {
+       "name": "V-JEPA 2",
+       "sport": "Self-supervised video world model",
+       "desc": "",
+       "links": [
+        [
+         "Paper",
+         "https://arxiv.org/abs/2506.09985"
+        ],
+        [
+         "Code",
+         "https://github.com/facebookresearch/vjepa2"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "title": "Books, tutorials and surveys",
+   "intro": "",
+   "groups": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Machine Learning in Sports: Open Approach for Next Play Analytics",
+       "sport": "Book · English · open access",
+       "desc": "Keisuke Fujii, SpringerBriefs in Computer Science, Springer, 2025.",
+       "links": [
+        [
+         "Read online",
+         "https://link.springer.com/book/10.1007/978-981-96-1445-5"
+        ],
+        [
+         "More",
+         "index.html#related"
+        ]
+       ]
+      },
+      {
+       "name": "AI時代のスポーツアナリティクス (Sports Analytics in the Age of AI)",
+       "sport": "Book · Japanese",
+       "desc": "Keisuke Fujii, University of Tokyo Press, 2026; exercises use OpenSTARLab.",
+       "links": [
+        [
+         "Publisher",
+         "https://www.utp.or.jp/book/b10160785.html"
+        ],
+        [
+         "More",
+         "index.html#related"
+        ]
+       ]
+      },
+      {
+       "name": "Sports video papers, 2017–2026",
+       "sport": "Survey for this tutorial",
+       "desc": "409 papers from CVsports, MMSports, CV4WS and the main conferences, labeled by stage, sport and method.",
+       "links": [
+        [
+         "Browse",
+         "reading-list.html#survey"
+        ],
+        [
+         "CSV",
+         "assets/sports_video_papers_2017-2026.csv"
+        ]
+       ]
+      },
+      {
+       "name": "LFA-FG 2026 tutorial",
+       "sport": "Tutorial",
+       "desc": "Keisuke Fujii's tutorial at LFA-FG 2026; Part 3 reuses some of its figures and clips.",
+       "links": [
+        [
+         "Website",
+         "https://sites.google.com/view/lfa-fg2026/"
+        ]
+       ]
+      },
+      {
+       "name": "Nagoya University Sports Machine Learning Workshop 2026",
+       "sport": "Workshop",
+       "desc": "Organized by the tutorial organizers.",
+       "links": [
+        [
+         "Website",
+         "https://sites.google.com/g.sp.m.is.nagoya-u.ac.jp/nu-ml-sports-workshop-2026"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

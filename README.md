@@ -81,8 +81,32 @@ video sit side by side and stack below 900px; phone tweaks are in the `max-width
 
 Both covers are resized to 400px wide. The `#contact` section (all three organizers' emails) is the last section.
 
+## Reading list and resource sheet
+
+`reading-list.html` and `resources.html` are generated; do not edit them by hand. Edit the data in `tools/reading/`,
+then rebuild (plain python3, no packages):
+
+```bash
+python3 tools/reading/build_reading_pages.py                                          # from the saved data
+python3 tools/reading/build_reading_pages.py --deck ../20261209/ACCV2026_tutorial_alll_v4.pptx   # re-read the deck first
+```
+
+- **Cited in the tutorial**: the entries of the deck's `References (n/N)` slides (saved in `deck_refs.json`), placed by
+  `curation.json` into a part and a topic. Photo and video credits are left out; industry, rules, news, model cards
+  and data go under "Also cited". Toru Tamaki's Part 6 slides cite papers that are not on the References slides; they
+  are listed in `curation.json` → `part6` with titles and links checked against arXiv, Crossref and CVF Open Access
+  (12 Dec 2026). One is still without a link: *Context-Interactive Reasoning* [Ai+, ECCV2026].
+- After a new deck, the build prints a warning for every reference that `curation.json` does not place, and for every
+  citation on a slide that is listed nowhere; add those to `curation.json` and rebuild.
+- **Survey**: `assets/sports_video_papers_2017-2026.csv` (409 rows; also offered as a download) is
+  `../paper_trends/papers.csv` from 2017 on. How it was collected and labeled: `../paper_trends/README.md`.
+- **Resource sheet**: `tools/reading/resources.json`. Links were checked on 12 Dec 2026 (HTTP status, or the GitHub API
+  for repositories); code links are the ones the authors give in their arXiv abstract or project page.
+- Styles for both pages: `assets/materials.css` (same palette and widths as `index.html`).
+- The date shown on both pages is `UPDATED` at the top of the build script.
+
 ## To update later
 
 - Clock times: the `Time` column in `#schedule` follows the 2026-09-04 planning table (9:00–12:00, indicative); update once ACCV publishes the hours.
-- Reading list / resource sheet: replace the `Coming soon` badges in `#materials` with links, and drop the yellow note under the slides preview.
+- Reading list: rebuild after the final deck (see above).
 - Presenter changes: `#schedule` and the hero `author-row`.
