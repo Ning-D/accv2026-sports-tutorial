@@ -79,7 +79,23 @@ video sit side by side and stack below 900px; phone tweaks are in the `max-width
   Details, cover (`assets/fujii_book_jp_cover.jpg`, from the publisher's 画像をダウンロード link) and the sample PDF
   link come from https://www.utp.or.jp/book/b10160785.html.
 
-Both covers are resized to 400px wide. The `#contact` section (all three organizers' emails) is the last section.
+Both covers are resized to 400px wide. The `#contact` section is the last section: one line with all three
+organizers' emails.
+
+## Related events (end of Materials)
+
+"Related events by the organizers" shows two cards (`.event-grid`, stacked below 700px), each a screenshot of the
+banner of the workshop's Google Sites page, linking to that site:
+
+- NU Sports ML Workshop 2026 (August 19-20, 2026): https://sites.google.com/g.sp.m.is.nagoya-u.ac.jp/nu-ml-sports-workshop-2026
+  → `assets/event_nu_sports_ml_2026.jpg`
+- NU Sports ML Workshop 2025 (July 24-25, 2025): https://sites.google.com/g.sp.m.is.nagoya-u.ac.jp/nu-ml-sports-workshop
+  → `assets/event_nu_sports_ml_2025.jpg` (the 2026 site's "Previous" page links here)
+
+Taken 2026-12-12 with Playwright: page 1000px wide at 1.5x, the first `<section>` (the banner), cropped to the same
+1500×510 px for both and saved as JPEG. Dates are as stated on each site. To refresh after a site changes its
+banner, take the same screenshot again and keep the 1500×510 size (the `<img>` width/height and the CSS
+aspect-ratio assume it).
 
 ## Reading list and resource sheet
 

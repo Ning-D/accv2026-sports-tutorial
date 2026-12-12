@@ -254,8 +254,22 @@
       display: inline-block; font-size: 0.8rem; font-weight: 600; padding: 0.1rem 0.5rem;
       border-radius: 4px; background: var(--amber-bg); border: 1px solid var(--amber-bd); color: #7a5a00;
     }
-    ul.links { padding-left: 1.25rem; font-size: 0.95rem; color: #444; }
-    ul.links li { margin-bottom: 0.35rem; }
+    /* Related events: banner screenshots of the workshop sites, two side by side (stacked below 700px) */
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 0.75rem; }
+    .event-card {
+      display: block; border: 1px solid var(--g200); border-radius: 10px; overflow: hidden;
+      background: #fff; color: var(--ink); transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .event-card:hover { text-decoration: none; box-shadow: 0 8px 22px rgba(0,0,0,0.14); transform: translateY(-2px); }
+    .event-card img { display: block; width: 100%; height: auto; aspect-ratio: 1500 / 510; background: #2b2b2b; }
+    .event-info {
+      display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+      gap: 0.2rem 0.9rem; padding: 0.8rem 1.1rem;
+    }
+    .event-info strong { color: var(--g900); }
+    .event-meta { color: var(--muted); font-size: 0.92rem; }
+    @media (max-width: 700px) { .event-grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { .event-card { transition: none; } .event-card:hover { transform: none; } }
 
     /* ── Related material (two book cards side by side; stacked below 1000px) ── */
     .book-intro { margin-bottom: 1.1rem; }
@@ -675,10 +689,27 @@
     </div>
   </div>
 
+  <!-- Previews: the banner of each workshop site, screenshot on 12 December 2026 (1000px wide page, 1.5x, Playwright).
+       Dates as stated on each site's home page. -->
   <h3>Related events by the organizers</h3>
-  <ul class="links">
-    <li><a href="https://sites.google.com/g.sp.m.is.nagoya-u.ac.jp/nu-ml-sports-workshop-2026">Nagoya University Sports Machine Learning Workshop 2026</a></li>
-  </ul>
+  <div class="event-grid">
+    <a class="event-card" href="https://sites.google.com/g.sp.m.is.nagoya-u.ac.jp/nu-ml-sports-workshop-2026" target="_blank" rel="noopener">
+      <img src="assets/event_nu_sports_ml_2026.jpg" width="1500" height="510" loading="lazy"
+           alt="Header of the NU Sports ML Workshop 2026 website">
+      <span class="event-info">
+        <strong>NU Sports ML Workshop 2026 &#8599;</strong>
+        <span class="event-meta">August 19&ndash;20, 2026 &middot; Nagoya University</span>
+      </span>
+    </a>
+    <a class="event-card" href="https://sites.google.com/g.sp.m.is.nagoya-u.ac.jp/nu-ml-sports-workshop" target="_blank" rel="noopener">
+      <img src="assets/event_nu_sports_ml_2025.jpg" width="1500" height="510" loading="lazy"
+           alt="Header of the NU Sports ML Workshop 2025 website">
+      <span class="event-info">
+        <strong>NU Sports ML Workshop 2025 &#8599;</strong>
+        <span class="event-meta">July 24&ndash;25, 2025 &middot; Nagoya University</span>
+      </span>
+    </a>
+  </div>
 </section>
 
 <!-- ── Related material ──
