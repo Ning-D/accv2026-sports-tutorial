@@ -67,6 +67,13 @@ Content width is the `--page-w` variable in `:root` (1440px since 2026-12-12; wa
 video sit side by side and stack below 900px; phone tweaks are in the `max-width: 600px` block. Check at 1920,
 1366, 820, 390 and 320 px wide (no horizontal scrolling).
 
+## Related Material (bottom of the page)
+
+`#related` holds a card for Keisuke Fujii's open-access book *Machine Learning in Sports: Open Approach for Next Play
+Analytics* (SpringerBriefs in Computer Science, 2025, CC BY 4.0, DOI 10.1007/978-981-96-1445-5; details checked
+against Crossref). The cover `assets/fujii_book_cover.jpg` is the image on slide 12 of
+`../20261209/ACCV2026_tutorial_alll_v3.pptx`, resized to 400px. Add further books or papers as more `.book-card`s.
+
 ## To update later
 
 - Clock times: the `Time` column in `#schedule` follows the 2026-09-04 planning table (9:00–12:00, indicative); update once ACCV publishes the hours.

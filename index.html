@@ -257,6 +257,36 @@
     ul.links { padding-left: 1.25rem; font-size: 0.95rem; color: #444; }
     ul.links li { margin-bottom: 0.35rem; }
 
+    /* ── Related material (book card at the bottom) ── */
+    .book-card {
+      display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 2rem; align-items: center;
+      border: 1px solid var(--g200); border-radius: 10px; padding: 1.5rem 1.75rem; max-width: 1040px;
+      background: linear-gradient(135deg, #fff 0%, var(--g50) 100%);
+    }
+    .book-cover { display: block; }
+    .book-cover img {
+      width: 100%; height: auto; display: block; border-radius: 2px 6px 6px 2px;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.28); transition: transform 0.2s;
+    }
+    .book-cover:hover img { transform: translateY(-3px); }
+    .book-kicker {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem;
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--g600);
+    }
+    .book-kicker .oa {
+      font-size: 0.8rem; letter-spacing: 0.02em; text-transform: none; padding: 0.05rem 0.55rem;
+      border-radius: 4px; background: var(--g600); color: #fff;
+    }
+    .book-info h3 { font-size: 1.4rem; line-height: 1.3; color: var(--g900); margin: 0.35rem 0; }
+    .book-info h3 .sub { display: block; font-size: 0.82em; font-weight: 600; color: var(--g800); }
+    .book-meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.7rem; }
+    .book-desc { max-width: 80ch; }
+    .book-info .media-actions { margin-top: 1rem; }
+    @media (max-width: 600px) {
+      .book-card { grid-template-columns: 1fr; gap: 1.25rem; padding: 1.25rem; }
+      .book-cover { width: 150px; justify-self: center; }
+    }
+
     /* ── Footer ── */
     footer {
       background: var(--g900); color: var(--g300); text-align: center;
@@ -629,6 +659,33 @@
 
   <h3>Contact</h3>
   <p>Questions about the tutorial: <a href="mailto:ding.ning@nitech.ac.jp">ding.ning@nitech.ac.jp</a></p>
+</section>
+
+<!-- ── Related material ──
+     Cover image: from the tutorial deck (slide 12 of ACCV2026_tutorial_alll_v3.pptx, where Part 1 cites the book).
+     Book details checked against Crossref (DOI 10.1007/978-981-96-1445-5): SpringerBriefs in Computer Science, 2025, CC BY 4.0. -->
+<section id="related">
+  <h2>Related Material</h2>
+  <div class="book-card">
+    <a class="book-cover" href="https://link.springer.com/book/10.1007/978-981-96-1445-5" target="_blank" rel="noopener">
+      <img src="assets/fujii_book_cover.jpg" width="400" height="606" loading="lazy"
+           alt="Cover of the book Machine Learning in Sports: Open Approach for Next Play Analytics by Keisuke Fujii">
+    </a>
+    <div class="book-info">
+      <div class="book-kicker">Book by co-organizer Keisuke Fujii <span class="oa">Open access</span></div>
+      <h3>Machine Learning in Sports<span class="sub">Open Approach for Next Play Analytics</span></h3>
+      <p class="book-meta">Keisuke Fujii &middot; SpringerBriefs in Computer Science &middot; Springer, 2025</p>
+      <p class="book-desc">
+        Brings together computer vision, predictive analysis and reinforcement learning: how to capture and analyze
+        real sports data, and how to use it to predict, evaluate and suggest the next play. Free to read and download
+        (CC&nbsp;BY&nbsp;4.0).
+      </p>
+      <div class="media-actions">
+        <a class="btn primary" href="https://link.springer.com/book/10.1007/978-981-96-1445-5" target="_blank" rel="noopener">Read online &#8599;</a>
+        <a class="btn" href="https://link.springer.com/content/pdf/10.1007/978-981-96-1445-5.pdf" target="_blank" rel="noopener">Download PDF</a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ── Footer ── -->
