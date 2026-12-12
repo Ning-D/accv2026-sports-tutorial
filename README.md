@@ -47,16 +47,19 @@ The slides are one PDF, `ACCV2026_tutorial_slides.pdf`, in the shared Drive fold
 https://drive.google.com/drive/folders/1OnTbsuzXTU5OWLKd3EnDlCE_bh2wBEQe (anyone with the link can view; files inherit it).
 File id `1OPAhX2mO-G-jZU9ryUjR6EfKsg1h-ehc`; the page uses it in four places: the yellow hero button, the
 embedded preview below the hero (`/preview`, next to the demo video), its Open PDF / Download buttons, and the
-Slides card in `#materials`. Since 2026-12-12 it is a one-page "TBD" placeholder.
+Slides card in `#materials`. Until the full deck is uploaded it holds only the Welcome slide (slide 1 of
+`../20261209/ACCV2026_tutorial_alll_v4.pptx`, exported with LibreOffice on 2026-12-12).
 
-To publish the real deck, **replace the file in place** so the id (and every link on the site) stays the same:
+To publish the real deck, **replace the file in place** so the id (and every link on the site) stays the same.
+Any of these works:
 
-```bash
-rclone copyto final.pdf gdrive:ACCV2026_tutorial_slides.pdf --drive-root-folder-id 1OnTbsuzXTU5OWLKd3EnDlCE_bh2wBEQe
-```
+- Drive web: upload a PDF with exactly the same name into the folder and choose **Replace existing file** (it becomes
+  a new version of the same file).
+- Drive web: right-click the file → File information → Manage versions → Upload new version (any file name).
+- Command line: `rclone copyto final.pdf gdrive:ACCV2026_tutorial_slides.pdf --drive-root-folder-id 1OnTbsuzXTU5OWLKd3EnDlCE_bh2wBEQe`
 
-(or in Drive: right-click the file → File information → Manage versions → Upload new version). Uploading it as a
-new file gives a new id, and then the four links in `index.html` must be updated.
+"Keep both files", or deleting the old file before uploading, gives a new id; then the links in `index.html` must
+be updated. Drive can take a few minutes to refresh the preview after a new version.
 
 ## Layout
 
