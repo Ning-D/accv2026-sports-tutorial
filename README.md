@@ -41,8 +41,31 @@ left/right mirror. Other close matches for the current volley: CRO_MOR_193322 11
 NET_ARG_222226 18 1036 (all with `--mirror`). `tools/worldpose_scan.py` is the older heuristic scorer.
 `tools/lowpoly_athlete.py` is the earlier silhouette-based generator (YOLO on a broadcast frame), kept for reference.
 
+## Slides (PDF on Google Drive)
+
+The slides are one PDF, `ACCV2026_tutorial_slides.pdf`, in the shared Drive folder
+https://drive.google.com/drive/folders/1OnTbsuzXTU5OWLKd3EnDlCE_bh2wBEQe (anyone with the link can view; files inherit it).
+File id `1OPAhX2mO-G-jZU9ryUjR6EfKsg1h-ehc`; the page uses it in four places: the yellow hero button, the
+embedded preview below the hero (`/preview`, next to the demo video), its Open PDF / Download buttons, and the
+Slides card in `#materials`. Since 2026-12-12 it is a one-page "TBD" placeholder.
+
+To publish the real deck, **replace the file in place** so the id (and every link on the site) stays the same:
+
+```bash
+rclone copyto final.pdf gdrive:ACCV2026_tutorial_slides.pdf --drive-root-folder-id 1OnTbsuzXTU5OWLKd3EnDlCE_bh2wBEQe
+```
+
+(or in Drive: right-click the file → File information → Manage versions → Upload new version). Uploading it as a
+new file gives a new id, and then the four links in `index.html` must be updated.
+
+## Layout
+
+Content width is the `--page-w` variable in `:root` (1440px since 2026-12-12; was 900px). Slides preview and demo
+video sit side by side and stack below 900px; phone tweaks are in the `max-width: 600px` block. Check at 1920,
+1366, 820, 390 and 320 px wide (no horizontal scrolling).
+
 ## To update later
 
 - Clock times: the `Time` column in `#schedule` follows the 2026-09-04 planning table (9:00–12:00, indicative); update once ACCV publishes the hours.
-- Slides / reading list / resource sheet: replace the `Coming soon` badges in `#materials` with links.
+- Reading list / resource sheet: replace the `Coming soon` badges in `#materials` with links, and drop the yellow note under the slides preview.
 - Presenter changes: `#schedule` and the hero `author-row`.

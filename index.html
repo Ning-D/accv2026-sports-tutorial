@@ -9,7 +9,9 @@
   <style>
     /* ── Reset & base ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; font-size: 100%; }              /* 16px on phones */
+    @media (min-width: 601px)  { html { font-size: 106.25%; } }    /* 17px tablets */
+    @media (min-width: 1200px) { html { font-size: 112.5%; } }     /* 18px desktops */
     :root {
       --g900: #1f3d12;
       --g800: #2f5a1c;
@@ -24,10 +26,12 @@
       --amber: #ffb300;
       --ink: #222;
       --muted: #555;
+      --page-w: 1440px;                       /* max content width (sections, slides + video row) */
+      --gutter: clamp(1rem, 3.5vw, 2.5rem);   /* left/right padding, shrinks on phones */
     }
     body {
       font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      font-size: 16px;
+      font-size: 1rem;
       line-height: 1.7;
       color: var(--ink);
       background: #fff;
@@ -65,7 +69,7 @@
     }
     header h1 {
       font-size: clamp(1.5rem, 4vw, 2.4rem); font-weight: 800; line-height: 1.25;
-      max-width: 1000px; margin: 0 auto 1.5rem;
+      max-width: 1200px; margin: 0 auto 1.5rem;
     }
     header h1 .subtitle { display: block; font-size: 1em; font-weight: 800; }
     /* "Sports": bigger, shine sweep + glow pulse */
@@ -79,18 +83,21 @@
     }
     @keyframes hl-sweep { 0%, 15% { background-position: 120% 0; } 55%, 100% { background-position: -40% 0; } }
     @media (prefers-reduced-motion: reduce) { header h1 .hl { animation: none; } }
-    header .meta { color: var(--g200); font-size: 0.95rem; margin-bottom: 2rem; }
+    header .meta { color: var(--g200); font-size: 1rem; margin-bottom: 2rem; }
     header .meta strong { color: #fff; }
     .author-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-bottom: 1.5rem; }
     .author-pill { text-align: center; }
-    .author-pill .name { font-size: 1.05rem; font-weight: 700; color: #fff; }
-    .author-pill .affil { font-size: 0.85rem; color: var(--g300); }
+    .author-pill .name { font-size: 1.1rem; font-weight: 700; color: #fff; }
+    .author-pill .affil { font-size: 0.9rem; color: var(--g300); }
+    .hero-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
     .hero-links a {
-      display: inline-block; margin: 0 0.4rem; padding: 0.45rem 1rem;
+      display: inline-block; padding: 0.45rem 1rem;
       border: 1px solid var(--g300); border-radius: 999px;
-      color: #fff; font-weight: 600; font-size: 0.9rem;
+      color: #fff; font-weight: 600; font-size: 0.95rem;
     }
     .hero-links a:hover { background: rgba(255,255,255,0.12); text-decoration: none; }
+    .hero-links a.primary { background: #ffd23f; border-color: #ffd23f; color: var(--g900); font-weight: 700; }
+    .hero-links a.primary:hover { background: #ffe066; }
     /* wireframe athletes: real WorldPose SMPL meshes of World Cup players, tools/worldpose_lowpoly.py */
     .hero-art {
       position: absolute; z-index: 0; pointer-events: none; opacity: 0.5;
@@ -113,15 +120,38 @@
       .hero-art.ball { display: none; }
     }
 
-    /* ── Demo video (below the hero) ── */
-    .demo { max-width: 760px; margin: 2rem auto 0; padding: 0 1.5rem; position: relative; }
-    .demo video { width: 100%; display: block; border-radius: 12px; box-shadow: 0 14px 40px rgba(0,0,0,0.35); background: #050d09; }
-    .demo .demo-caption { font-size: 0.85rem; color: var(--g700, #4a5f52); margin: 0.7rem 0.2rem 0; line-height: 1.5; }
+    /* ── Slides preview + demo video (below the hero, side by side; stacked on phones) ── */
+    .top-wrap { max-width: var(--page-w); margin: 0 auto; padding: 2rem var(--gutter) 0; }
+    .media-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+    .media { min-width: 0; }
+    .media-head {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+      gap: 0.5rem 1rem; min-height: 2.25rem; margin-bottom: 0.6rem;
+    }
+    .media-label { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--g600); }
+    .media-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .btn {
+      display: inline-block; padding: 0.3rem 0.95rem; border-radius: 999px; line-height: 1.5;
+      border: 1px solid var(--g600); color: var(--g800); font-weight: 600; font-size: 0.9rem; white-space: nowrap;
+    }
+    .btn:hover { background: var(--g50); text-decoration: none; }
+    .btn.primary { background: var(--g600); color: #fff; }
+    .btn.primary:hover { background: var(--g700); }
+    .slides-frame {
+      position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden;
+      box-shadow: 0 14px 40px rgba(0,0,0,0.35); background: #e9efe6;
+    }
+    .slides-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    #slides { scroll-margin-top: 4.5rem; }
+    .demo video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 12px; box-shadow: 0 14px 40px rgba(0,0,0,0.35); background: #050d09; }
+    .demo .demo-caption { font-size: 0.92rem; color: var(--g700, #4a5f52); margin: 0.7rem 0.2rem 0; line-height: 1.5; }
     .demo .demo-caption strong { color: var(--g900); }
     .demo .demo-caption a { color: inherit; text-decoration: underline; }
-    .slides-note { margin-top: 2rem; }
+    @media (max-width: 900px) {
+      .media-row { grid-template-columns: 1fr; gap: 1.75rem; }
+    }
     /* ── Sections ── */
-    section { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem; }
+    section { max-width: var(--page-w); margin: 0 auto; padding: 3rem var(--gutter); }
     section + section { border-top: 1px solid var(--g100); }
     h2 {
       font-size: 1.5rem; font-weight: 800; color: var(--g900);
@@ -141,26 +171,27 @@
       background: var(--g50); border-left: 4px solid var(--g600);
       border-radius: 6px; padding: 1rem 1.25rem;
     }
-    .pillar .num { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; color: var(--g600); }
+    .pillar .num { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; color: var(--g600); }
     .pillar strong { display: block; color: var(--g900); margin-bottom: 0.3rem; }
-    .pillar p { font-size: 0.88rem; margin: 0; color: #444; }
+    .pillar p { font-size: 0.95rem; margin: 0; color: #444; }
 
     .slides-note {
-      max-width: 900px; margin: 1.5rem auto 0; padding: 0.9rem 1.25rem;
+      margin-top: 1.25rem; padding: 0.9rem 1.25rem;
       background: var(--amber-bg); border: 1px solid var(--amber-bd);
       border-left: 4px solid var(--amber); border-radius: 6px;
-      font-size: 0.95rem; color: #5d4037;
+      font-size: 1rem; color: #5d4037;
     }
     .slides-note a { color: var(--g900); }
 
     /* ── Audience / objectives ── */
     .objectives {
       list-style: none; padding: 0; margin: 1rem 0;
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0.75rem;
     }
+    @media (min-width: 1100px) { .objectives { grid-template-columns: repeat(3, 1fr); } }
     .objectives li {
       background: var(--g50); border-radius: 6px; padding: 0.75rem 1rem;
-      font-size: 0.9rem; display: flex; gap: 0.6rem; align-items: flex-start;
+      font-size: 0.95rem; display: flex; gap: 0.6rem; align-items: flex-start;
     }
     .objectives li::before { content: "✓"; color: var(--g600); font-weight: 800; flex-shrink: 0; }
     .objectives li strong { color: var(--g900); }
@@ -180,11 +211,11 @@
     .schedule-table ul { margin: 0.3rem 0 0 1.1rem; padding: 0; color: var(--muted); }
     .schedule-table li { margin-bottom: 0.2rem; }
     .talk-title { font-weight: 700; color: var(--g900); font-size: 1.12rem; }
-    .sched-note { font-size: 0.85rem; color: var(--muted); margin-top: 0.75rem; }
+    .sched-note { font-size: 0.9rem; color: var(--muted); margin-top: 0.75rem; }
 
     /* ── Organizer cards ── */
     .organizer-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
       gap: 1.5rem; margin-top: 1.5rem;
     }
     .organizer-card {
@@ -196,42 +227,54 @@
       width: 96px; height: 96px; border-radius: 50%; object-fit: cover;
       display: block; margin: 0 auto 1rem; border: 3px solid var(--g100);
     }
-    .organizer-card h3 { margin: 0 0 0.2rem; font-size: 1rem; color: var(--g900); }
-    .organizer-card .org-affil { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.4rem; }
-    .organizer-card .org-links { font-size: 0.8rem; }
+    .organizer-card h3 { margin: 0 0 0.2rem; font-size: 1.08rem; color: var(--g900); }
+    .organizer-card .org-affil { font-size: 0.9rem; color: var(--muted); margin-bottom: 0.4rem; }
+    .organizer-card .org-links { font-size: 0.85rem; }
     .organizer-card .org-links a { margin: 0 0.3rem; }
     .organizer-card .org-bio {
-      margin-top: 0.75rem; font-size: 0.82rem; color: var(--muted);
+      margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted);
       text-align: left; line-height: 1.5;
     }
 
     /* ── Resources ── */
     .res-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
       gap: 1rem; margin-top: 1rem;
     }
+    .res-card .open {
+      display: inline-block; font-size: 0.85rem; font-weight: 700; padding: 0.1rem 0.6rem;
+      border-radius: 4px; background: var(--g600); color: #fff; white-space: nowrap;
+    }
+    .res-card .open:hover { background: var(--g700); text-decoration: none; }
     .res-card {
-      border: 1px solid var(--g200); border-radius: 8px; padding: 1rem 1.25rem; font-size: 0.9rem;
+      border: 1px solid var(--g200); border-radius: 8px; padding: 1rem 1.25rem; font-size: 0.95rem;
     }
     .res-card strong { display: block; color: var(--g900); margin-bottom: 0.3rem; }
     .res-card .soon {
-      display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 0.1rem 0.5rem;
+      display: inline-block; font-size: 0.8rem; font-weight: 600; padding: 0.1rem 0.5rem;
       border-radius: 4px; background: var(--amber-bg); border: 1px solid var(--amber-bd); color: #7a5a00;
     }
-    ul.links { padding-left: 1.25rem; font-size: 0.9rem; color: #444; }
+    ul.links { padding-left: 1.25rem; font-size: 0.95rem; color: #444; }
     ul.links li { margin-bottom: 0.35rem; }
 
     /* ── Footer ── */
     footer {
       background: var(--g900); color: var(--g300); text-align: center;
-      padding: 1.5rem 1rem; font-size: 0.82rem;
+      padding: 1.5rem 1rem; font-size: 0.88rem;
     }
     footer a { color: var(--g200); }
 
     /* ── Responsive ── */
     @media (max-width: 600px) {
-      nav { gap: 1rem; font-size: 0.8rem; flex-wrap: wrap; }
-      header { padding: 2.5rem 1rem 2rem; }
+      nav { gap: 0.2rem 1.1rem; padding: 0.5rem 0.75rem; flex-wrap: wrap; }
+      nav a { font-size: 0.8rem; letter-spacing: 0.02em; }
+      header { padding: 2rem 1rem 1.75rem; min-height: 0; }
+      header .venue { font-size: 0.85rem; margin-bottom: 0.75rem; }
+      header h1 { margin-bottom: 1.1rem; }
+      .author-row { gap: 0.5rem 1.5rem; margin-bottom: 1rem; }
+      header .meta { margin-bottom: 1.25rem; }
+      .top-wrap { padding-top: 1.5rem; }
+      section { padding-top: 2.25rem; padding-bottom: 2.25rem; }
       .schedule-table td.time, .schedule-table td.presenter { width: auto; }
     }
   </style>
@@ -240,6 +283,7 @@
 
 <!-- ── Navigation ── -->
 <nav>
+  <a href="#slides">Slides</a>
   <a href="#about">About</a>
   <a href="#audience">Audience</a>
   <a href="#schedule">Schedule</a>
@@ -268,16 +312,40 @@
     </div>
   </div>
   <div class="meta">
-    <strong>Tuesday, December 15, 2026 &middot; Morning &middot; Room 1008</strong><br>
-    Osaka International Convention Center, Osaka, Japan
+    <strong>Tuesday, December&nbsp;15, 2026 &middot; Morning &middot; Room&nbsp;1008</strong><br>
+    Osaka International Convention Center, Osaka,&nbsp;Japan
   </div>
   <div class="hero-links">
+    <a class="primary" href="https://drive.google.com/file/d/1OPAhX2mO-G-jZU9ryUjR6EfKsg1h-ehc/view" target="_blank" rel="noopener">Slides (PDF) &#8599;</a>
     <a href="https://accv2026.org/tutorials/">ACCV 2026 tutorials page &rarr;</a>
   </div>
 </header>
 
-<!-- ── Demo video ── -->
-<div class="demo">
+<!-- ── Slides preview + demo video ──
+     The slides are one PDF on Google Drive (file id 1OPAhX2mO-G-jZU9ryUjR6EfKsg1h-ehc). Replacing that file in place
+     (Drive "Manage versions", or rclone copyto, see README) keeps the id, so nothing here needs to change. -->
+<div class="top-wrap">
+<div class="media-row">
+<div class="media" id="slides">
+  <div class="media-head">
+    <span class="media-label">Tutorial slides</span>
+    <span class="media-actions">
+      <a class="btn primary" href="https://drive.google.com/file/d/1OPAhX2mO-G-jZU9ryUjR6EfKsg1h-ehc/view" target="_blank" rel="noopener">Open PDF &#8599;</a>
+      <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1OPAhX2mO-G-jZU9ryUjR6EfKsg1h-ehc">Download</a>
+    </span>
+  </div>
+  <div class="slides-frame">
+    <iframe src="https://drive.google.com/file/d/1OPAhX2mO-G-jZU9ryUjR6EfKsg1h-ehc/preview" title="Tutorial slides (PDF preview)" allow="fullscreen" allowfullscreen></iframe>
+  </div>
+  <!-- ── Slides note ── -->
+  <div class="slides-note">
+    The reading list and the resource sheet will be posted here before the tutorial.
+  </div>
+</div>
+<div class="media demo">
+  <div class="media-head">
+    <span class="media-label">Demo video</span>
+  </div>
   <video controls autoplay muted loop playsinline preload="metadata" poster="assets/demo/gsr_flyin_poster.jpg">
     <source src="assets/demo/gsr_flyin_demo.mp4" type="video/mp4">
   </video>
@@ -291,11 +359,8 @@
     Narration synthesised with Kokoro-82M (open-source TTS).
   </p>
 </div>
-
-<!-- ── Slides note ── -->
-<div class="slides-note">
-  Slides, the reading list, and the resource sheet will be posted here before the tutorial.
-</div>
+</div><!-- /media-row -->
+</div><!-- /top-wrap -->
 
 <!-- ── About ── -->
 <section id="about">
@@ -541,7 +606,7 @@
   <div class="res-grid">
     <div class="res-card">
       <strong>Slides</strong>
-      PDF slides for each part of the tutorial. <span class="soon">Coming soon</span>
+      The tutorial slide deck (PDF). <a class="open" href="https://drive.google.com/file/d/1OPAhX2mO-G-jZU9ryUjR6EfKsg1h-ehc/view" target="_blank" rel="noopener">Open PDF &#8599;</a>
     </div>
     <div class="res-card">
       <strong>Reading list</strong>
