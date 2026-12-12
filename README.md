@@ -79,7 +79,7 @@ video sit side by side and stack below 900px; phone tweaks are in the `max-width
   Details, cover (`assets/fujii_book_jp_cover.jpg`, from the publisher's 画像をダウンロード link) and the sample PDF
   link come from https://www.utp.or.jp/book/b10160785.html.
 
-The intro line ties the books to the tutorial: the English book is cited on slide 12 of `alll_v4` (Part 1); the
+The intro line is one short sentence ("Further reading on the topics of this tutorial."). Why it fits: the English book is cited on slide 12 of `alll_v4` (Part 1); the
 Japanese book's chapters 2-4 (data from video; prediction and play evaluation; agent models and simulation) match
 Parts 2 and 5. The Japanese book is not in the slides. Both covers are resized to 400px wide. The `#contact` section is the last section: one line with all three
 organizers' emails.
