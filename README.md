@@ -69,10 +69,17 @@ video sit side by side and stack below 900px; phone tweaks are in the `max-width
 
 ## Related Material (bottom of the page)
 
-`#related` holds a card for Keisuke Fujii's open-access book *Machine Learning in Sports: Open Approach for Next Play
-Analytics* (SpringerBriefs in Computer Science, 2025, CC BY 4.0, DOI 10.1007/978-981-96-1445-5; details checked
-against Crossref). The cover `assets/fujii_book_cover.jpg` is the image on slide 12 of
-`../20261209/ACCV2026_tutorial_alll_v3.pptx`, resized to 400px. Add further books or papers as more `.book-card`s.
+`#related` shows Keisuke Fujii's two books side by side (`.book-grid`, stacked below 1000px):
+
+- *Machine Learning in Sports: Open Approach for Next Play Analytics* (SpringerBriefs in Computer Science, 2025,
+  open access CC BY 4.0, DOI 10.1007/978-981-96-1445-5; checked against Crossref). Cover
+  `assets/fujii_book_cover.jpg` = the image on slide 12 of `../20261209/ACCV2026_tutorial_alll_v3.pptx`.
+- 『AI時代のスポーツアナリティクス』 (*Sports Analytics in the Age of AI*, as printed on the cover), University of Tokyo
+  Press, 2026-05-26, ISBN 978-4-13-052709-5, A5, 244 pp.; 35th Okawa Publications Prize (UTP news, 2026-10-22).
+  Details, cover (`assets/fujii_book_jp_cover.jpg`, from the publisher's 画像をダウンロード link) and the sample PDF
+  link come from https://www.utp.or.jp/book/b10160785.html.
+
+Both covers are resized to 400px wide. The `#contact` section (all three organizers' emails) is the last section.
 
 ## To update later
 
